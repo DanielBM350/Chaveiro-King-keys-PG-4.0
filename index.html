@@ -1,1265 +1,176 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chaveiro King Keys PG | Atendimento 24h, Serviços & Tri Legal — Ponta Grossa, Porto Alegre</title>
-    <meta name="description" content="Chaveiro King Keys PG - Atendimento imediato 24h, abertura de residências e veículos, chaves codificadas, eletrônica, marido de aluguel, informática e títulos do Tri Legal na Av. Principal da Ponta Grossa, 1110 (ao lado da Flora São Miguel), Porto Alegre - RS.">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <title>Chaveiro King Keys PG</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+      line-height: 1.5;
+    }
 
-    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800;900&display=swap" rel="stylesheet">
+    .container {
+      width: 100%;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 16px;
+    }
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    .hero-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
 
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Plus Jakarta Sans', 'sans-serif'],
-                    },
-                    colors: {
-                        obsidian: '#0A0A0C',
-                        surface: '#121216',
-                        surfaceLight: '#1A1A20',
-                        gold: {
-                            light: '#F5D061',
-                            DEFAULT: '#D4AF37',
-                            dark: '#9E7F1B'
-                        },
-                        triGreen: {
-                            light: '#22C55E',
-                            DEFAULT: '#15803D',
-                            dark: '#064E3B'
-                        }
-                    },
-                    boxShadow: {
-                        'gold-glow': '0 0 28px rgba(212, 175, 55, 0.28)',
-                        'green-glow': '0 16px 38px -8px rgba(21, 128, 61, 0.55)',
-                    }
-                }
-            }
-        }
-    </script>
+    .card {
+      background-color: #1f2937;
+      border: 1px solid #374151;
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
 
-    <style>
-        body {
-            background-color: #0A0A0C;
-            color: #F3F4F6;
-            overflow-x: hidden;
-        }
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
 
-        .bg-luxury-grid {
-            background-image:
-                radial-gradient(circle at 18% 8%, rgba(212, 175, 55, 0.12), transparent 36%),
-                radial-gradient(circle at 82% 28%, rgba(21, 128, 61, 0.16), transparent 42%),
-                radial-gradient(rgba(212, 175, 55, 0.09) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 100%, 26px 26px;
-        }
+    h2 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
 
-        .text-gold-gradient {
-            background: linear-gradient(135deg, #FFF3C4 0%, #D4AF37 52%, #A68216 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+    p {
+      color: #e5e7eb;
+      margin-bottom: 12px;
+    }
 
-        .trilegal-panel-bg {
-            background: radial-gradient(circle at 25% 20%, #22C55E 0%, #15803D 55%, #064E3B 100%);
-            border: 2px solid rgba(134, 239, 172, 0.55);
-            box-shadow: 0 20px 45px -12px rgba(21, 128, 61, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.25);
-        }
+    .btn-whats {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background-color: #16a34a;
+      color: #ffffff;
+      font-weight: bold;
+      padding: 14px 18px;
+      border-radius: 10px;
+    }
 
-        .trilegal-3d-title {
-            text-shadow:
-                0 2px 0 #052e16,
-                0 4px 0 #022c22,
-                0 8px 18px rgba(0, 0, 0, 0.45);
-        }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
 
-        .card-hover {
-            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-        }
+    @media (min-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
 
-        .card-hover:hover {
-            transform: translateY(-4px);
-            border-color: rgba(212, 175, 55, 0.65);
-            box-shadow: 0 16px 34px -12px rgba(212, 175, 55, 0.25);
-        }
+    .service-item {
+      background-color: #111827;
+      border: 1px solid #374151;
+      border-radius: 10px;
+      padding: 12px;
+    }
 
-        @keyframes pulse-ring {
-            0% { transform: scale(0.95); opacity: 0.75; }
-            70% { transform: scale(1.25); opacity: 0; }
-            100% { transform: scale(1.25); opacity: 0; }
-        }
+    .iframe-wrap {
+      width: 100%;
+      overflow: hidden;
+      border-radius: 10px;
+      background-color: #ffffff;
+    }
 
-        .animate-pulse-ring::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            border-radius: 9999px;
-            background-color: #22C55E;
-            z-index: -1;
-            animation: pulse-ring 2s infinite;
-        }
-    </style>
+    .iframe-wrap iframe {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      min-height: 420px;
+      border: 0;
+    }
+  </style>
 </head>
-<body class="antialiased selection:bg-gold selection:text-obsidian">
+<body>
+  <main class="container">
+    <img src="./PSX_20261213_213818.jpg" alt="Chaveiro King Keys PG" class="hero-img" />
 
-    <!-- =====================================================================
-         1. BANNER DO TOPO (SEM CABEÇALHO SUPERIOR) & SEÇÃO TRI LEGAL
-         ===================================================================== -->
-    <section id="inicio" class="bg-luxury-grid pt-4 pb-12 sm:pt-6 sm:pb-16 border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-            <!-- Banner Horizontal do Topo (Chaveiro King Keys PG - Canva PNG) -->
-            <div class="rounded-3xl overflow-hidden border border-gold/35 shadow-2xl bg-surface">
-                <img id="header-canva-banner"
-                     src="https://export-download.canva.com/GAOVk/DAHdqOGAOVk/-1/0/0001-7357155184283334368.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T031918Z&X-Amz-Expires=84361&X-Amz-Signature=c191c81ac8a93ceeb5d9aa3f433c4ab4f56de49f408afb6bca4a062ee592d338&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Mon%2C%2014%20Dec%202026%2002%3A45%3A19%20GMT"
-                     alt="Chaveiro King Keys PG - Cabeçalho Canva Oficial"
-                     class="w-full h-auto max-h-[340px] object-cover block"
-                     onerror="handleHeaderBannerFallback(this)">
-
-                <!-- Fallback Elegante em SVG/CSS caso o link temporário do Canva expire -->
-                <div id="header-banner-fallback" class="hidden px-6 py-8 sm:px-10 sm:py-10 bg-gradient-to-r from-obsidian via-surfaceLight to-obsidian relative overflow-hidden">
-                    <div class="flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
-                        <div class="flex items-center gap-4 sm:gap-5 text-center md:text-left flex-col sm:flex-row">
-                            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-gold-light via-gold to-gold-dark text-obsidian flex items-center justify-center shadow-gold-glow shrink-0">
-                                <i class="fa-solid fa-crown text-3xl sm:text-4xl"></i>
-                            </div>
-                            <div>
-                                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-extrabold uppercase tracking-wider mb-2">
-                                    <span class="w-2 h-2 rounded-full bg-gold animate-ping"></span>
-                                    Serviço 24 Horas • Atendimento Imediato
-                                </span>
-                                <h1 class="font-display font-black text-3xl sm:text-5xl text-white tracking-tight leading-none">
-                                    CHAVEIRO <span class="text-gold-gradient">KING KEYS PG</span>
-                                </h1>
-                                <p class="text-xs sm:text-sm text-gray-300 mt-2">
-                                    Aberturas Residenciais e Automotivas • Chaves Codificadas • Eletrônica • Marido de Aluguel • Informática • Tri Legal
-                                </p>
-                            </div>
-                        </div>
-                        <div class="hidden lg:flex items-center justify-center w-24 h-24 rounded-full border-2 border-gold/40 bg-gold/10 text-gold">
-                            <i class="fa-solid fa-key text-4xl -rotate-45"></i>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- =====================================================================
-                 SEÇÃO DESTACADA TRI LEGAL: DUAS COLUNAS LADO A LADO NO DESKTOP
-                 (5 Colunas Esquerda: GIF Quadradinho | 7 Colunas Direita: Painel Branco Compacto com Rolagem)
-                 ===================================================================== -->
-            <div id="trilegal-secao" class="mt-7 sm:mt-9 w-full max-w-full overflow-hidden">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-7 items-stretch w-full">
-
-                    <!-- COLUNA ESQUERDA (5 Colunas): Cabeçalho Simples + GIF Preenchendo Todo o Quadradinho + CTA -->
-                    <div class="lg:col-span-5 min-w-0 w-full flex flex-col justify-between bg-surface/90 border border-white/15 rounded-2xl sm:rounded-3xl p-3.5 sm:p-5 shadow-xl overflow-hidden">
-                        <div class="w-full min-w-0">
-                            <h2 class="font-display font-black text-xl sm:text-3xl text-yellow-300 tracking-tight leading-none">
-                                Tri <span class="text-white">Legal</span>
-                            </h2>
-                            <p class="text-xs sm:text-sm text-gray-200 font-semibold mt-1.5 break-words">
-                                Sorteios todos os <strong class="text-yellow-300">DOMINGOS às 09h00</strong>! Garanta seu título na loja ou via Pix pelo WhatsApp.
-                            </p>
-
-                            <!-- Quadradinho Completo do GIF / Imagem do Tri Legal -->
-                            <div class="relative my-3 rounded-2xl bg-triGreen overflow-hidden border border-white/20 w-full max-w-full aspect-square max-h-[260px] sm:max-h-[320px] mx-auto flex items-center justify-center">
-                                <img id="trilegal-media-img"
-                                     src="https://media.canva.com/v2/document-image/hash:-1614427625/height:335/id:DAHdp00Dpo4/type:B/width:596?brand=BACD2cEhIOE&csig=AAAAAAAAAAAAAAAAAAAAAH8V7_yAbkom5EyyxpBQbMZHzyB24cW5He897nWX7siI&exp=1797212920&osig=AAAAAAAAAAAAAAAAAAAAAEY4gXrLyNDqlEStiARyStRrppVnkkcZX2KWTmMqow8H&page=1&signed=brand%2Cpage%2Cversion&signer=document-rpc&version=2"
-                                     alt="Tri Legal - Bonequinho e Título da Sorte"
-                                     class="w-full h-full max-w-full object-cover block"
-                                     onerror="handleTrilegalMediaFallback()">
-
-                                <!-- Fallback Vetorial do Bonequinho e Trevo Tri Legal -->
-                                <div id="trilegal-vector-fallback" class="hidden flex-col items-center justify-center p-4 text-center w-full h-full">
-                                    <svg viewBox="0 0 210 245" class="w-40 h-auto drop-shadow-2xl" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bonequinho da Sorte Tri Legal">
-                                        <circle cx="105" cy="122" r="84" fill="#fef08a" opacity="0.22"/>
-                                        <g transform="translate(22, 22) rotate(-15)">
-                                            <circle cx="14" cy="14" r="9" fill="#4ade80" stroke="#052e16" stroke-width="2.5"/>
-                                            <circle cx="28" cy="14" r="9" fill="#4ade80" stroke="#052e16" stroke-width="2.5"/>
-                                            <circle cx="14" cy="28" r="9" fill="#4ade80" stroke="#052e16" stroke-width="2.5"/>
-                                            <circle cx="28" cy="28" r="9" fill="#4ade80" stroke="#052e16" stroke-width="2.5"/>
-                                            <circle cx="21" cy="21" r="5" fill="#facc15"/>
-                                        </g>
-                                        <ellipse cx="108" cy="56" rx="66" ry="20" fill="#5c2d16" stroke="#2e1307" stroke-width="3.5"/>
-                                        <path d="M68 54 Q72 18 108 18 Q144 18 148 54 Z" fill="#7c3f20" stroke="#2e1307" stroke-width="3.5"/>
-                                        <path d="M71 46 Q108 53 145 46" fill="none" stroke="#f59e0b" stroke-width="4"/>
-                                        <circle cx="67" cy="88" r="9.5" fill="#fdba8c" stroke="#7c2d12" stroke-width="3"/>
-                                        <circle cx="149" cy="88" r="9.5" fill="#fdba8c" stroke="#7c2d12" stroke-width="3"/>
-                                        <path d="M72 60 Q108 55 144 60 Q150 110 108 118 Q66 110 72 60 Z" fill="#fed7aa" stroke="#7c2d12" stroke-width="3.5"/>
-                                        <ellipse cx="93" cy="81" rx="6" ry="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
-                                        <circle cx="94" cy="81" r="3.5" fill="#166534"/>
-                                        <ellipse cx="123" cy="81" rx="6" ry="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
-                                        <circle cx="122" cy="81" r="3.5" fill="#166534"/>
-                                        <path d="M88 100 Q108 116 128 100 Z" fill="#ffffff" stroke="#7c2d12" stroke-width="3" stroke-linejoin="round"/>
-                                        <path d="M64 126 Q108 114 152 126 L160 176 L56 176 Z" fill="#ffffff" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round"/>
-                                        <path d="M84 118 L108 136 L132 118 L122 128 L108 150 L94 128 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="2.5" stroke-linejoin="round"/>
-                                        <circle cx="108" cy="131" r="6" fill="#facc15" stroke="#7f1d1d" stroke-width="2"/>
-                                        <path d="M152 132 L184 128 L184 144 L154 150" fill="#ffffff" stroke="#1e293b" stroke-width="3.5" stroke-linejoin="round"/>
-                                        <circle cx="187" cy="136" r="9.5" fill="#fed7aa" stroke="#7c2d12" stroke-width="3"/>
-                                        <rect x="192" y="131" width="14" height="6.5" rx="3" fill="#fed7aa" stroke="#7c2d12" stroke-width="2.5"/>
-                                        <path d="M58 174 L158 174 L164 218 L114 218 L108 194 L102 218 L52 218 Z" fill="#3f6212" stroke="#1a2e05" stroke-width="3.5" stroke-linejoin="round"/>
-                                        <rect x="58" y="170" width="100" height="10" rx="4" fill="#78350f" stroke="#2e1307" stroke-width="2.5"/>
-                                        <circle cx="108" cy="175" r="8.5" fill="#d4af37" stroke="#78350f" stroke-width="2.5"/>
-                                    </svg>
-                                </div>
-
-                                <!-- Controles discretos para trocar GIF/Foto -->
-                                <div class="absolute bottom-2.5 right-2.5 flex items-center gap-1.5">
-                                    <label for="trilegal-gif-input"
-                                           class="cursor-pointer inline-flex items-center gap-1 bg-black/70 hover:bg-black/90 text-white text-[10px] font-bold px-2.5 py-1.5 rounded-lg border border-white/20 transition">
-                                        <i class="fa-solid fa-image text-yellow-300"></i>
-                                        <span>Trocar GIF</span>
-                                    </label>
-                                    <input id="trilegal-gif-input" type="file" accept="image/*" class="hidden">
-
-                                    <button type="button" id="trilegal-reset-gif-btn"
-                                            class="hidden inline-flex items-center justify-center bg-red-600/90 hover:bg-red-600 text-white text-[10px] font-bold w-6 h-6 rounded-lg transition"
-                                            title="Restaurar imagem padrão">
-                                        <i class="fa-solid fa-rotate-left"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </div>
-                    <!-- COLUNA LATERAL DIREITA (7 Colunas): MINI SITE DE RESULTADOS DO TRI LEGAL COM BARRA DE ROLAGEM -->
-                    <div class="lg:col-span-7 min-w-0 w-full bg-white text-gray-900 rounded-2xl p-3.5 sm:p-5 shadow-2xl border border-gray-200 flex flex-col justify-between max-h-[260px] sm:max-h-[245px] overflow-hidden">
-                        <!-- Cabeçalho Compacto -->
-                        <div class="flex flex-wrap sm:flex-nowrap items-start sm:items-center justify-between gap-2 pb-2 border-b border-gray-200 shrink-0 min-w-0">
-                            <div class="min-w-0">
-                                <h3 class="font-display font-black text-base sm:text-lg text-gray-900 leading-tight">
-                                    Resultado Semanal — Tri Legal
-                                </h3>
-                                <div class="flex flex-wrap items-center gap-x-3 gap-y-0.5 mt-0.5 text-[11px] text-gray-600 font-semibold">
-                                    <span>Data: <strong id="trilegal-draw-date" class="text-gray-900">--/--/----</strong></span>
-                                    <span>Horário: <strong id="trilegal-draw-time" class="text-gray-900">Domingo • 09h00</strong></span>
-                                </div>
-                            </div>
-
-                            <span id="trilegal-sync-badge"
-                                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 text-[10px] font-bold shrink-0">
-                                <i class="fa-solid fa-rotate fa-spin"></i>
-                                <span>Verificando...</span>
-                            </span>
-                            <span id="trilegal-source-label" class="hidden">app.vidatrilegal.com.br/resultados-desktop</span>
-                        </div>
-
-                        <!-- Área Rolável Interna: Mini Site Oficial em Iframe + Fallback Automático -->
-                        <div class="overflow-y-auto overflow-x-hidden pr-1 my-2 flex-1 min-h-0 min-w-0 w-full relative rounded-xl border border-gray-200 bg-gray-50">
-                            <!-- Mini Site Oficial do Tri Legal (Desktop Resultados) -->
-                            <iframe id="trilegal-official-iframe"
-                                    src="https://app.vidatrilegal.com.br/resultados-desktop"
-                                    title="Resultados Oficiais Tri Legal"
-                                    class="w-full max-w-full h-[380px] border-0 block bg-white"
-                                    loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade"
-                                    onload="handleOfficialIframeLoad()"></iframe>
-
-                            <!-- Camada Fallback caso o site oficial bloqueie iframe ou esteja aguardando domingo -->
-                            <div id="trilegal-fallback-layer" class="p-2.5">
-                                <!-- Caixa de Aguardo aos Domingos -->
-                                <div id="trilegal-sunday-waiting-box" class="hidden py-3 px-3 rounded-xl bg-amber-50 border border-dashed border-amber-300 text-center">
-                                    <p class="font-display font-extrabold text-xs sm:text-sm text-gray-900">
-                                        Aguardando o sorteio de hoje — Domingo • 09h00
-                                    </p>
-                                    <p class="text-[11px] text-gray-600 mt-0.5">
-                                        Resultado zerado para o novo sorteio ou edite em <strong>Corrigir / Manual</strong>.
-                                    </p>
-                                </div>
-
-                                <!-- Lista dos Prêmios e Ganhadores -->
-                                <div id="trilegal-winners-list" class="space-y-1.5">
-                                    <!-- Renderizado via JS -->
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Rodapé Compacto: Copiar p/ Postar + Site Oficial + Corrigir / Manual -->
-                        <div class="pt-2 border-t border-gray-200 flex items-center justify-between gap-2 shrink-0">
-                            <button type="button" id="copy-trilegal-post-btn"
-                                    class="inline-flex items-center justify-center gap-1.5 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs px-3 py-1.5 rounded-lg shadow transition cursor-pointer">
-                                <i class="fa-regular fa-copy"></i>
-                                <span id="copy-trilegal-btn-text">Copiar p/ Postar</span>
-                            </button>
-
-                            <div class="flex items-center gap-1.5">
-                                <a href="https://app.vidatrilegal.com.br/resultados-desktop" target="_blank" rel="noopener noreferrer"
-                                   class="inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold text-[11px] transition">
-                                    <span>Abrir Resultados</span>
-                                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
-                                </a>
-
-                                <button type="button" id="open-manual-trilegal-btn"
-                                        class="inline-flex items-center justify-center gap-1 px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-950 font-bold text-[11px] border border-amber-300 transition cursor-pointer">
-                                    <i class="fa-solid fa-pen-to-square"></i>
-                                    <span>Corrigir / Manual</span>
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- =====================================================================
-                 3. CONTATO PRINCIPAL DOURADO ACIMA DO ENDEREÇO (SEM DUPLICIDADE)
-                 ===================================================================== -->
-            <div class="mt-8 max-w-3xl mx-auto text-center">
-                <a href="https://wa.me/5551985921775?text=Ol%C3%A1%20Chaveiro%20King%20Keys%20PG!%20Vim%20pelo%20site%20e%20gostaria%20de%20atendimento."
-                   target="_blank" rel="noopener noreferrer"
-                   class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-gold-light via-gold to-gold-dark hover:brightness-110 text-obsidian font-display font-black text-lg sm:text-xl px-8 py-4 rounded-2xl shadow-gold-glow transition transform hover:-translate-y-0.5">
-                    <i class="fa-brands fa-whatsapp text-2xl sm:text-3xl"></i>
-                    <span>(51) 98592-1775</span>
-                </a>
-
-                <div class="mt-3.5 px-5 py-3 rounded-2xl bg-surface border border-white/10 text-xs sm:text-sm text-gray-200 flex flex-col sm:flex-row items-center justify-center gap-2">
-                    <span class="inline-flex items-center gap-1.5 font-semibold text-white">
-                        <i class="fa-solid fa-location-dot text-gold"></i>
-                        Av. Principal da Ponta Grossa, 1110 - Ponta Grossa, Porto Alegre - RS
-                    </span>
-                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/35 text-emerald-300 font-bold text-xs">
-                        <i class="fa-solid fa-store"></i> Referência: Ao lado da Flora São Miguel
-                    </span>
-                </div>
-            </div>
-
-        </div>
+    <section class="card">
+      <h1>Chaveiro King Keys PG</h1>
+      <p>Atendimento ágil em Ponta Grossa e região. Contacto direto pelo WhatsApp (51) 98592-1775.</p>
+      <a
+        href="https://wa.me/5551985921775?text=Ol%C3%A1%2C%20gostaria%20de%20atendimento%20com%20a%20Chaveiro%20King%20Keys%20PG."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-whats"
+      >
+        Chamar no WhatsApp
+      </a>
     </section>
 
-    <!-- =====================================================================
-         4. CATÁLOGO DE SERVIÇOS — CHAVEIRO KING KEYS PG
-         ===================================================================== -->
-    <section id="servicos" class="py-16 bg-surface/60 border-b border-white/10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-10">
-                <span class="text-gold font-extrabold text-xs uppercase tracking-widest">Chaveiro King Keys PG</span>
-                <h2 class="font-display font-black text-2xl sm:text-4xl text-white mt-1.5">
-                    Nossos Serviços & Soluções
-                </h2>
-                <p class="text-gray-400 text-sm mt-2">
-                    Atendimento rápido e garantido na Ponta Grossa e toda a Zona Sul de Porto Alegre.
-                </p>
-
-                <!-- Filtros de Categoria -->
-                <div class="flex flex-wrap items-center justify-center gap-2 mt-6" id="service-filter-tabs">
-                    <button type="button" onclick="filterServices('all')" data-filter="all"
-                            class="service-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-gold text-obsidian transition cursor-pointer">
-                        Todos os Serviços
-                    </button>
-                    <button type="button" onclick="filterServices('chaveiro')" data-filter="chaveiro"
-                            class="service-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceLight text-gray-300 border border-white/10 hover:text-white transition cursor-pointer">
-                        🔑 Chaveiro 24h
-                    </button>
-                    <button type="button" onclick="filterServices('eletronica')" data-filter="eletronica"
-                            class="service-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceLight text-gray-300 border border-white/10 hover:text-white transition cursor-pointer">
-                        📺 Eletrônica
-                    </button>
-                    <button type="button" onclick="filterServices('marido')" data-filter="marido"
-                            class="service-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceLight text-gray-300 border border-white/10 hover:text-white transition cursor-pointer">
-                        🛠️ Marido de Aluguel
-                    </button>
-                    <button type="button" onclick="filterServices('informatica')" data-filter="informatica"
-                            class="service-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-surfaceLight text-gray-300 border border-white/10 hover:text-white transition cursor-pointer">
-                        💻 Informática & Tri Legal
-                    </button>
-                </div>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-6" id="services-grid">
-
-                <!-- Card 1: Chaveiro 24h Atendimento Imediato -->
-                <div class="service-card bg-surface border border-white/10 rounded-3xl p-6 card-hover flex flex-col justify-between" data-category="chaveiro">
-                    <div>
-                        <div class="flex items-center gap-3.5 mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-gold/15 text-gold flex items-center justify-center text-xl shrink-0">
-                                <i class="fa-solid fa-key -rotate-45"></i>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold block">Atendimento Imediato 24h</span>
-                                <h3 class="font-display font-bold text-xl text-white">Chaveiro Residencial & Automotivo</h3>
-                            </div>
-                        </div>
-                        <ul class="space-y-2.5 text-sm text-gray-300 mb-6">
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-gold mt-1"></i><span>Abertura urgente de residências, comércios, veículos e portões</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-gold mt-1"></i><span>Troca de cilindros, segredos e instalação de fechaduras</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-gold mt-1"></i><span>Chaves codificadas / transponder, telecomandos e chave canivete</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-gold mt-1"></i><span>Cópias de controles de portão, tags e chaveiros a laser</span></li>
-                        </ul>
-                    </div>
-                    <button type="button" onclick="selectServiceForQuote('Chaveiro 24h Atendimento Imediato')"
-                            class="w-full py-3.5 px-4 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-extrabold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Solicitar Chaveiro 24h</span>
-                        <i class="fa-solid fa-arrow-down"></i>
-                    </button>
-                </div>
-
-                <!-- Card 2: Eletrônica em Geral -->
-                <div class="service-card bg-surface border border-white/10 rounded-3xl p-6 card-hover flex flex-col justify-between" data-category="eletronica">
-                    <div>
-                        <div class="flex items-center gap-3.5 mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-sky-400 flex items-center justify-center text-xl shrink-0">
-                                <i class="fa-solid fa-tv"></i>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-sky-400 block">Assistência Técnica</span>
-                                <h3 class="font-display font-bold text-xl text-white">Eletrônica em Geral</h3>
-                            </div>
-                        </div>
-                        <ul class="space-y-2.5 text-sm text-gray-300 mb-6">
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-sky-400 mt-1"></i><span>Conserto de TVs (LED, Smart TV, som, imagem e fontes)</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-sky-400 mt-1"></i><span>Manutenção de Micro-ondas e Airfryer</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-sky-400 mt-1"></i><span>Reparo em aparelhos de som, caixas amplificadas e placas eletrônicas</span></li>
-                        </ul>
-                    </div>
-                    <button type="button" onclick="selectServiceForQuote('Eletrônica em Geral (TV, Micro-ondas, Airfryer, Som)')"
-                            class="w-full py-3.5 px-4 rounded-xl bg-surfaceLight hover:bg-gold hover:text-obsidian text-white font-bold text-sm border border-white/10 transition flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Pedir Orçamento de Eletrônica</span>
-                        <i class="fa-solid fa-arrow-down"></i>
-                    </button>
-                </div>
-
-                <!-- Card 3: Marido de Aluguel & Reformas -->
-                <div class="service-card bg-surface border border-white/10 rounded-3xl p-6 card-hover flex flex-col justify-between" data-category="marido">
-                    <div>
-                        <div class="flex items-center gap-3.5 mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center text-xl shrink-0">
-                                <i class="fa-solid fa-paint-roller"></i>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 block">Manutenção & Acabamento</span>
-                                <h3 class="font-display font-bold text-xl text-white">Marido de Aluguel e Reformas</h3>
-                            </div>
-                        </div>
-                        <ul class="space-y-2.5 text-sm text-gray-300 mb-6">
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-amber-400 mt-1"></i><span>Pintura residencial e comercial com acabamento fino</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-amber-400 mt-1"></i><span>Efeitos decorativos: Marmorização e Cimento Queimado</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-amber-400 mt-1"></i><span>Pequenos reparos de elétrica, hidráulica, suportes e instalações</span></li>
-                        </ul>
-                    </div>
-                    <button type="button" onclick="selectServiceForQuote('Marido de Aluguel e Reformas')"
-                            class="w-full py-3.5 px-4 rounded-xl bg-surfaceLight hover:bg-gold hover:text-obsidian text-white font-bold text-sm border border-white/10 transition flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Solicitar Marido de Aluguel</span>
-                        <i class="fa-solid fa-arrow-down"></i>
-                    </button>
-                </div>
-
-                <!-- Card 4: Informática & Títulos Tri Legal -->
-                <div class="service-card bg-surface border border-white/10 rounded-3xl p-6 card-hover flex flex-col justify-between" data-category="informatica">
-                    <div>
-                        <div class="flex items-center gap-3.5 mb-4">
-                            <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl shrink-0">
-                                <i class="fa-solid fa-laptop-code"></i>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-400 block">Tecnologia & Sorte</span>
-                                <h3 class="font-display font-bold text-xl text-white">Informática & Venda de Títulos Tri Legal</h3>
-                            </div>
-                        </div>
-                        <ul class="space-y-2.5 text-sm text-gray-300 mb-6">
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i><span>Formatação, manutenção, limpeza e otimização de PCs e notebooks</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-emerald-400 mt-1"></i><span>Artes digitais e suporte técnico personalizado</span></li>
-                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-clover text-emerald-400 mt-1"></i><span>Venda oficial de títulos do <strong class="text-white">Tri Legal</strong> (POA, Região Metropolitana e Litoral)</span></li>
-                        </ul>
-                    </div>
-                    <button type="button" onclick="selectServiceForQuote('Informática / Título Tri Legal')"
-                            class="w-full py-3.5 px-4 rounded-xl bg-triGreen hover:bg-triGreen-light text-white font-bold text-sm transition flex items-center justify-center gap-2 cursor-pointer">
-                        <span>Solicitar Informática / Tri Legal</span>
-                        <i class="fa-solid fa-arrow-down"></i>
-                    </button>
-                </div>
-
-            </div>
-        </div>
+    <section class="card">
+      <h2>Serviços</h2>
+      <div class="grid">
+        <div class="service-item">Abertura de portas, carros e portões</div>
+        <div class="service-item">Troca e manutenção de cilindros e fechaduras</div>
+        <div class="service-item">Controles de portão e tags de acesso</div>
+        <div class="service-item">Chaves automotivas e serviços sob consulta</div>
+      </div>
     </section>
 
-    <!-- =====================================================================
-         5. GERADOR RÁPIDO DE ORÇAMENTO WHATSAPP + MAPA INTERATIVO
-         ===================================================================== -->
-    <section id="orcamento" class="py-16 bg-obsidian">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
-
-                <!-- Gerador de Orçamento WhatsApp (5 Colunas) -->
-                <div class="lg:col-span-5 bg-surface border border-gold/25 rounded-3xl p-6 sm:p-7 flex flex-col justify-between shadow-xl">
-                    <div>
-                        <span class="text-gold font-extrabold text-xs uppercase tracking-widest">Atendimento Direto</span>
-                        <h2 class="font-display font-black text-2xl text-white mt-1">
-                            Orçamento Rápido no WhatsApp
-                        </h2>
-                        <p class="text-xs sm:text-sm text-gray-400 mt-1 mb-5">
-                            Escolha o serviço, informe seu bairro e envie direto para o Chaveiro King Keys PG.
-                        </p>
-
-                        <form id="whatsapp-quote-form" class="space-y-4">
-                            <div>
-                                <label for="quote-service" class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Serviço Desejado
-                                </label>
-                                <select id="quote-service"
-                                        class="w-full bg-surfaceLight border border-white/15 focus:border-gold rounded-xl px-4 py-3 text-sm text-white outline-none">
-                                    <option value="Chaveiro 24h Atendimento Imediato">🔑 Chaveiro 24h Atendimento Imediato</option>
-                                    <option value="Quero adquirir um título do Tri Legal">🍀 Título do Tri Legal (POA / Metro / Litoral)</option>
-                                    <option value="Eletrônica em Geral (TV, Micro-ondas, Airfryer, Som)">📺 Eletrônica em Geral (TV, Micro-ondas, Airfryer, Som)</option>
-                                    <option value="Marido de Aluguel e Reformas">🛠️ Marido de Aluguel e Reformas</option>
-                                    <option value="Informática / Título Tri Legal">💻 Informática & Suporte</option>
-                                </select>
-                            </div>
-
-                            <div>
-                                <label for="quote-neighborhood" class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Seu Bairro / Região
-                                </label>
-                                <input type="text" id="quote-neighborhood" placeholder="Ex.: Ponta Grossa, Belém Novo, Restinga..."
-                                       class="w-full bg-surfaceLight border border-white/15 focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 outline-none">
-                            </div>
-
-                            <div>
-                                <label for="quote-details" class="block text-xs font-bold uppercase tracking-wider text-gray-300 mb-1.5">
-                                    Descrição do Pedido
-                                </label>
-                                <textarea id="quote-details" rows="3" placeholder="Ex.: Preciso abrir uma porta, consertar micro-ondas ou comprar 2 títulos do Tri Legal..."
-                                          class="w-full bg-surfaceLight border border-white/15 focus:border-gold rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 outline-none"></textarea>
-                            </div>
-
-                            <button type="submit"
-                                    class="w-full bg-gradient-to-r from-gold-light via-gold to-gold-dark hover:brightness-110 text-obsidian font-display font-black text-sm sm:text-base py-4 px-5 rounded-2xl shadow-gold-glow flex items-center justify-center gap-2.5 transition cursor-pointer">
-                                <i class="fa-brands fa-whatsapp text-xl"></i>
-                                <span>Enviar Mensagem no WhatsApp</span>
-                            </button>
-                        </form>
-                    </div>
-
-                    <div class="mt-6 pt-5 border-t border-white/10 text-xs text-gray-300 space-y-1.5">
-                        <div class="flex items-center justify-between">
-                            <span class="font-bold text-white"><i class="fa-regular fa-clock text-gold mr-1.5"></i>Loja Física (Seg a Sáb):</span>
-                            <span class="text-gold font-bold">08h00 às 19h00</span>
-                        </div>
-                        <p class="text-gray-400 leading-relaxed">
-                            <strong class="text-gold">Plantão 24 Horas:</strong> Atendimento imediato para urgências de chaveiro após as 19h e aos domingos.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Mapa Interativo Google Maps (7 Colunas) -->
-                <div id="localizacao" class="lg:col-span-7 bg-surface border border-white/10 rounded-3xl p-6 sm:p-7 flex flex-col justify-between">
-                    <div>
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-5">
-                            <div>
-                                <a href="https://wa.me/5551985921775?text=Ol%C3%A1%20Chaveiro%20King%20Keys%20PG!"
-                                   target="_blank" rel="noopener noreferrer"
-                                   class="inline-flex items-center gap-2 text-gold font-extrabold text-sm mb-1 hover:underline">
-                                    <i class="fa-brands fa-whatsapp"></i> (51) 98592-1775
-                                </a>
-                                <h2 class="font-display font-black text-xl sm:text-2xl text-white">
-                                    Av. Principal da Ponta Grossa, 1110
-                                </h2>
-                                <p class="text-xs sm:text-sm text-emerald-400 font-bold mt-0.5">
-                                    <i class="fa-solid fa-store mr-1"></i> Ponta Grossa, Porto Alegre - RS — Referência: Ao lado da Flora São Miguel
-                                </p>
-                            </div>
-
-                            <a href="https://www.google.com/maps/search/?api=1&query=Av.+Principal+da+Ponta+Grossa,+1110+-+Ponta+Grossa,+Porto+Alegre+-+RS"
-                               target="_blank" rel="noopener noreferrer"
-                               class="shrink-0 inline-flex items-center justify-center gap-2 bg-gold hover:bg-gold-light text-obsidian font-extrabold text-xs sm:text-sm px-4 py-3 rounded-xl transition">
-                                <i class="fa-solid fa-diamond-turn-right"></i>
-                                <span>Traçar Rota</span>
-                            </a>
-                        </div>
-
-                        <div class="w-full h-72 sm:h-80 rounded-2xl overflow-hidden border border-white/15 bg-obsidian">
-                            <iframe
-                                title="Mapa Chaveiro King Keys PG - Av. Principal da Ponta Grossa, 1110 (ao lado da Flora São Miguel), Porto Alegre - RS"
-                                class="w-full h-full border-0"
-                                loading="lazy"
-                                referrerpolicy="no-referrer-when-downgrade"
-                                src="https://maps.google.com/maps?q=Av.%20Principal%20da%20Ponta%20Grossa,%201110%20-%20Ponta%20Grossa,%20Porto%20Alegre%20-%20RS&t=&z=16&ie=UTF8&iwloc=&output=embed">
-                            </iframe>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
+    <section class="card">
+      <h2>Resultados Tri Legal</h2>
+      <div class="iframe-wrap">
+        <iframe
+          src="about:blank"
+          title="Resultados Tri Legal"
+          loading="lazy"
+        ></iframe>
+      </div>
     </section>
+  </main>
 
-    <!-- =====================================================================
-         6. RODAPÉ COMPLETO — CHAVEIRO KING KEYS PG
-         ===================================================================== -->
-    <footer class="bg-surface border-t border-white/10 py-8 pb-24 sm:pb-8">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-400 text-center sm:text-left">
-            <div>
-                <span class="font-display font-extrabold text-white text-sm">Chaveiro <span class="text-gold">King Keys PG</span> — Atendimento 24 Horas</span>
-                <p class="mt-1">Av. Principal da Ponta Grossa, 1110 - Ponta Grossa, Porto Alegre - RS • Referência: Ao lado da Flora São Miguel</p>
-            </div>
-            <div>
-                <a href="https://wa.me/5551985921775" target="_blank" rel="noopener noreferrer" class="text-gold font-bold hover:underline">
-                    WhatsApp: (51) 98592-1775
-                </a>
-                <p class="mt-1">© <span id="current-year"></span> Chaveiro King Keys PG. Todos os direitos reservados.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Botão Flutuante do WhatsApp -->
-    <a href="https://wa.me/5551985921775?text=Ol%C3%A1%20Chaveiro%20King%20Keys%20PG!%20Gostaria%20de%20atendimento."
-       target="_blank" rel="noopener noreferrer"
-       aria-label="WhatsApp Chaveiro King Keys PG"
-       class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-obsidian shadow-2xl flex items-center justify-center transition transform hover:scale-110 animate-pulse-ring">
-        <i class="fa-brands fa-whatsapp text-3xl font-bold"></i>
-    </a>
-
-    <!-- =====================================================================
-         MODAL TOTALMENTE FUNCIONAL: CORRIGIR / MANUAL RESULTADO TRI LEGAL
-         (Com Colagem Inteligente do Texto Oficial + Edição Campo a Campo)
-         ===================================================================== -->
-    <div id="manual-trilegal-modal"
-         class="fixed inset-0 z-[9999] hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm"
-         role="dialog" aria-modal="true" aria-labelledby="manual-modal-title">
-        <div class="bg-white text-gray-900 w-full max-w-xl rounded-3xl shadow-2xl overflow-hidden border border-gray-200">
-            <div class="px-6 py-4 bg-emerald-800 text-white flex items-center justify-between">
-                <div>
-                    <h3 id="manual-modal-title" class="font-display font-extrabold text-base sm:text-lg">
-                        Corrigir / Atualizar Resultado Tri Legal
-                    </h3>
-                    <p class="text-[11px] text-emerald-100">Porto Alegre, Região Metropolitana e Litoral</p>
-                </div>
-                <button type="button" id="close-manual-trilegal-btn" aria-label="Fechar"
-                        class="w-9 h-9 rounded-full hover:bg-white/15 flex items-center justify-center transition cursor-pointer">
-                    <i class="fa-solid fa-xmark text-lg"></i>
-                </button>
-            </div>
-
-            <form id="manual-trilegal-form" class="p-5 sm:p-6 space-y-3.5 max-h-[82vh] overflow-y-auto text-sm">
-                <!-- Colagem Rápida do Site Oficial -->
-                <div class="p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200">
-                    <label for="manual-raw-paste" class="block text-xs font-extrabold uppercase text-emerald-900 mb-1">
-                        <i class="fa-solid fa-wand-magic-sparkles mr-1"></i> Preenchimento Automático (Opcional)
-                    </label>
-                    <p class="text-[11px] text-emerald-800 mb-2">
-                        Cole aqui o texto copiado do site oficial do Tri Legal e clique em <strong>Extrair Ganhadores</strong>:
-                    </p>
-                    <div class="flex flex-col sm:flex-row gap-2">
-                        <textarea id="manual-raw-paste" rows="2" placeholder="Cole o texto do resultado oficial aqui..."
-                                  class="w-full border border-emerald-300 focus:border-emerald-700 rounded-xl px-3 py-2 text-xs outline-none bg-white"></textarea>
-                        <button type="button" id="parse-raw-paste-btn"
-                                class="shrink-0 px-3.5 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs transition cursor-pointer">
-                            Extrair Ganhadores
-                        </button>
-                    </div>
-                </div>
-
-                <div class="grid sm:grid-cols-2 gap-3">
-                    <div>
-                        <label for="manual-draw-date" class="block text-xs font-bold uppercase text-gray-600 mb-1">Data do Sorteio (DD/MM/AAAA)</label>
-                        <input type="text" id="manual-draw-date" placeholder="Ex.: 13/12/2026"
-                               class="w-full border border-gray-300 focus:border-emerald-600 rounded-xl px-3.5 py-2.5 outline-none">
-                    </div>
-
-                    <div>
-                        <label for="manual-draw-time" class="block text-xs font-bold uppercase text-gray-600 mb-1">Horário do Sorteio / Publicação</label>
-                        <input type="text" id="manual-draw-time" placeholder="Ex.: Domingo • 09h00"
-                               class="w-full border border-gray-300 focus:border-emerald-600 rounded-xl px-3.5 py-2.5 outline-none">
-                    </div>
-                </div>
-
-                <div>
-                    <label for="manual-prize-1" class="block text-xs font-bold uppercase text-gray-600 mb-1">1º Prêmio (Título • Ganhador • Bairro/Cidade)</label>
-                    <input type="text" id="manual-prize-1" placeholder="Ex.: Título 142.890 — João S. (Ponta Grossa - POA)"
-                           class="w-full border border-gray-300 focus:border-emerald-600 rounded-xl px-3.5 py-2.5 outline-none">
-                </div>
-
-                <div>
-                    <label for="manual-prize-2" class="block text-xs font-bold uppercase text-gray-600 mb-1">2º Prêmio (Título • Ganhador • Bairro/Cidade)</label>
-                    <input type="text" id="manual-prize-2" placeholder="Ex.: Título 089.312 — Maria O. (Canoas - RS)"
-                           class="w-full border border-gray-300 focus:border-emerald-600 rounded-xl px-3.5 py-2.5 outline-none">
-                </div>
-
-                <div>
-                    <label for="manual-prize-3" class="block text-xs font-bold uppercase text-gray-600 mb-1">3º Prêmio (Título • Ganhador • Bairro/Cidade)</label>
-                    <input type="text" id="manual-prize-3" placeholder="Ex.: Título 310.455 — Carlos M. (Tramandaí - Litoral)"
-                           class="w-full border border-gray-300 focus:border-emerald-600 rounded-xl px-3.5 py-2.5 outline-none">
-                </div>
-
-                <div>
-                    <label for="manual-prize-special" class="block text-xs font-bold uppercase text-gray-600 mb-1">Rodadas Especiais / Giro da Sorte</label>
-                    <textarea id="manual-prize-special" rows="2" placeholder="Ex.: 30 giros de R$ 3.000,00 contemplados em POA, Metro e Litoral"
-                              class="w-full border border-gray-300 focus:border-emerald-600 rounded-xl px-3.5 py-2 outline-none"></textarea>
-                </div>
-
-                <div class="pt-2 flex items-center justify-between gap-2">
-                    <button type="button" id="clear-trilegal-today-btn"
-                            class="px-3.5 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs transition cursor-pointer">
-                        Zerar (Aguardar Sorteio)
-                    </button>
-
-                    <div class="flex items-center gap-2">
-                        <button type="button" id="cancel-manual-trilegal-btn"
-                                class="px-4 py-2.5 rounded-xl bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold text-xs transition cursor-pointer">
-                            Cancelar
-                        </button>
-                        <button type="submit"
-                                class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs shadow transition cursor-pointer">
-                            Salvar Resultado
-                        </button>
-                    </div>
-                </div>
-            </form>
-        </div>
-    </div>
-
-    <!-- =====================================================================
-        // 1. Fallback do Banner do Topo (tenta cabecalho-canva.png, depois 86408.jpg e por fim o banner SVG/CSS)
-        let headerFallbackStep = 0;
-        function handleHeaderBannerFallback(imgEl) {
-            if (headerFallbackStep === 0) {
-                headerFallbackStep = 1;
-                imgEl.src = 'cabecalho-canva.png';
-                return;
-            }
-            if (headerFallbackStep === 1) {
-                headerFallbackStep = 2;
-                imgEl.src = '86408.jpg';
-                return;
-            }
-            imgEl.classList.add('hidden');
-            const fallbackEl = document.getElementById('header-banner-fallback');
-            if (fallbackEl) fallbackEl.classList.remove('hidden');
+  <script>
+    const manifestData = {
+      name: "Chaveiro King Keys PG",
+      short_name: "King Keys PG",
+      start_url: "./",
+      display: "standalone",
+      background_color: "#111827",
+      theme_color: "#111827",
+      icons: [
+        {
+          src: "./PSX_20261213_213818.jpg",
+          sizes: "192x192",
+          type: "image/jpeg"
+        },
+        {
+          src: "./PSX_20261213_213818.jpg",
+          sizes: "512x512",
+          type: "image/jpeg"
         }
-
-        // 2. Fallback do GIF / Imagem do Tri Legal no Quadradinho
-        function handleHeaderBannerFallback(imgEl) {
-            if (!headerTriedLocal) {
-                headerTriedLocal = true;
-        // 4. Lógica Automática do Tri Legal (Fuso America/Sao_Paulo + Mini Site app.vidatrilegal.com.br/resultados-desktop)
-        const TRILEGAL_RESULTS_KEY = 'chaveiroKingKeysPg_triLegalResults_v3';
-
-        const drawDateEl = document.getElementById('trilegal-draw-date');
-        const drawTimeEl = document.getElementById('trilegal-draw-time');
-        const syncBadgeEl = document.getElementById('trilegal-sync-badge');
-        const sourceLabelEl = document.getElementById('trilegal-source-label');
-        const sundayWaitingBoxEl = document.getElementById('trilegal-sunday-waiting-box');
-        const winnersListEl = document.getElementById('trilegal-winners-list');
-        const officialIframeEl = document.getElementById('trilegal-official-iframe');
-        const fallbackLayerEl = document.getElementById('trilegal-fallback-layer');
-
-        function handleOfficialIframeLoad() {
-            if (!officialIframeEl || !fallbackLayerEl) return;
-            try {
-                // Se o navegador permitir ler o documento do iframe sem bloqueio de origem/X-Frame-Options
-                const doc = officialIframeEl.contentDocument || (officialIframeEl.contentWindow && officialIframeEl.contentWindow.document);
-                if (doc && doc.body && doc.body.innerText && doc.body.innerText.trim().length > 50) {
-                    const { lastSundayStr } = getSaoPauloDateParts();
-                    const parsed = parseTrilegalContent(doc.body.innerText, lastSundayStr);
-                    if (parsed && parsed.prizes.length > 0) {
-                        currentTrilegalState = {
-                            drawDate: parsed.drawDate,
-                            drawTime: parsed.drawTime,
-                            prizes: parsed.prizes,
-                            source: 'app.vidatrilegal.com.br/resultados-desktop',
-                            isWaitingSunday: false
-                        };
-                        renderTrilegalCard();
-                        setSyncStatus('ok', 'Mini site conectado', 'app.vidatrilegal.com.br');
-                    }
-                    fallbackLayerEl.classList.add('hidden');
-                    return;
-                }
-            } catch (e) {
-                // Em caso de restrição de cross-origin, mantém ambos disponíveis ou o fallback visível se vazio
-            }
-        }
-
-        try {
-            const savedMedia = localStorage.getItem(TRILEGAL_MEDIA_STORAGE_KEY);
-            if (savedMedia) applyCustomTrilegalMedia(savedMedia);
-        } catch (err) {}
-
-        trilegalGifInput.addEventListener('change', (e) => {
-            const file = e.target.files && e.target.files[0];
-            if (!file) return;
-            const reader = new FileReader();
-            reader.onload = (ev) => {
-                const result = ev.target && ev.target.result;
-                if (typeof result === 'string') {
-                    applyCustomTrilegalMedia(result);
-                    try {
-                        localStorage.setItem(TRILEGAL_MEDIA_STORAGE_KEY, result);
-                    } catch (storageErr) {}
-                }
-            };
-            reader.readAsDataURL(file);
-            e.target.value = '';
-        });
-
-        trilegalResetGifBtn.addEventListener('click', () => {
-            applyCustomTrilegalMedia(null);
-            try {
-                localStorage.removeItem(TRILEGAL_MEDIA_STORAGE_KEY);
-            } catch (storageErr) {}
-        });
-
-        // 4. Lógica Automática do Tri Legal (Fuso America/Sao_Paulo)
-        const TRILEGAL_RESULTS_KEY = 'chaveiroKingKeysPg_triLegalResults_v3';
-
-        const drawDateEl = document.getElementById('trilegal-draw-date');
-        const drawTimeEl = document.getElementById('trilegal-draw-time');
-        const syncBadgeEl = document.getElementById('trilegal-sync-badge');
-        const sourceLabelEl = document.getElementById('trilegal-source-label');
-        const sundayWaitingBoxEl = document.getElementById('trilegal-sunday-waiting-box');
-        const winnersListEl = document.getElementById('trilegal-winners-list');
-
-        function getSaoPauloDateParts() {
-            const now = new Date();
-            const formatter = new Intl.DateTimeFormat('en-CA', {
-                timeZone: 'America/Sao_Paulo',
-                year: 'numeric',
-                month: '2-digit',
-                day: '2-digit',
-                weekday: 'short',
-                hour: '2-digit',
-                minute: '2-digit',
-                hour12: false
-            });
-            const parts = formatter.formatToParts(now);
-            const map = {};
-            parts.forEach(p => { map[p.type] = p.value; });
-
-            const spDate = new Date(`${map.year}-${map.month}-${map.day}T12:00:00`);
-            const dayOfWeek = spDate.getDay(); // 0 = Domingo
-            const todayStr = `${map.day}/${map.month}/${map.year}`;
-            const currentTimeStr = `${map.hour}:${map.minute}`;
-
-            const lastSunday = new Date(spDate);
-            lastSunday.setDate(spDate.getDate() - dayOfWeek);
-            const ld = String(lastSunday.getDate()).padStart(2, '0');
-            const lm = String(lastSunday.getMonth() + 1).padStart(2, '0');
-            const ly = lastSunday.getFullYear();
-            const lastSundayStr = `${ld}/${lm}/${ly}`;
-
-            return {
-                isSunday: dayOfWeek === 0,
-                todayStr,
-                lastSundayStr,
-                currentTimeStr
-            };
-        }
-
-        let currentTrilegalState = {
-            drawDate: getSaoPauloDateParts().lastSundayStr,
-            drawTime: 'Domingo • 09h00',
-            prizes: [],
-            source: 'vidatrilegal.com.br',
-            isWaitingSunday: false
-        };
-
-        function setSyncStatus(type, text, sourceText) {
-            if (sourceText) sourceLabelEl.textContent = sourceText;
-            if (type === 'loading') {
-                syncBadgeEl.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[11px] font-bold';
-                syncBadgeEl.innerHTML = `<i class="fa-solid fa-rotate fa-spin"></i><span>${text}</span>`;
-            } else if (type === 'ok') {
-                syncBadgeEl.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-900 text-[11px] font-bold';
-                syncBadgeEl.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-600"></i><span>${text}</span>`;
-            } else {
-                syncBadgeEl.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[11px] font-bold';
-                syncBadgeEl.innerHTML = `<i class="fa-solid fa-clock"></i><span>${text}</span>`;
-            }
-        }
-
-        function renderTrilegalCard() {
-            drawDateEl.textContent = currentTrilegalState.drawDate;
-            drawTimeEl.textContent = currentTrilegalState.drawTime || 'Domingo • 09h00';
-
-            if (currentTrilegalState.isWaitingSunday || !currentTrilegalState.prizes || currentTrilegalState.prizes.length === 0) {
-                sundayWaitingBoxEl.classList.remove('hidden');
-                winnersListEl.innerHTML = '';
-                return;
-            }
-
-            sundayWaitingBoxEl.classList.add('hidden');
-            winnersListEl.innerHTML = '';
-
-            currentTrilegalState.prizes.forEach((item) => {
-                const row = document.createElement('div');
-                row.className = 'p-3.5 rounded-xl bg-gray-50 border border-gray-200 flex items-start sm:items-center gap-3';
-                row.innerHTML = `
-                    <span class="px-2.5 py-1 rounded-lg bg-emerald-700 text-white font-display font-extrabold text-xs shrink-0">
-                        ${item.label}
-                    </span>
-                    <span class="text-xs sm:text-sm font-bold text-gray-900 leading-snug">
-                        ${item.value}
-                    </span>
-                `;
-                winnersListEl.appendChild(row);
-            });
-        }
-
-        // Parser Inteligente para texto oficial ou colado manualmente
-        function parseTrilegalContent(rawText, fallbackSundayStr) {
-            if (!rawText || rawText.length < 40) return null;
-
-            let cleanText = rawText;
-            if (rawText.includes('<') && rawText.includes('>')) {
-                const parser = new DOMParser();
-                const doc = parser.parseFromString(rawText, 'text/html');
-                cleanText = (doc.body ? doc.body.textContent : rawText);
-            }
-            cleanText = cleanText.replace(/\s+/g, ' ').trim();
-
-            const dateMatches = cleanText.match(/\b(\d{2}\/\d{2}\/20\d{2})\b/g) || [];
-            const detectedDate = dateMatches.includes(fallbackSundayStr) ? fallbackSundayStr : (dateMatches[0] || null);
-
-            const timeMatch = cleanText.match(/\b(0?9[:h]00|10[:h]\d{2}|11[:h]\d{2}|12[:h]\d{2})\b/i);
-            const detectedTime = timeMatch ? `Domingo • ${timeMatch[1].replace(':', 'h')}` : 'Domingo • 09h00';
-
-            const p1Match = cleanText.match(/1[º°o]\s*Pr[eê]mio[:\-\s]+(.{10,160}?)(?=2[º°o]\s*Pr[eê]mio|$)/i);
-            const p2Match = cleanText.match(/2[º°o]\s*Pr[eê]mio[:\-\s]+(.{10,160}?)(?=3[º°o]\s*Pr[eê]mio|$)/i);
-            const p3Match = cleanText.match(/3[º°o]\s*Pr[eê]mio[:\-\s]+(.{10,160}?)(?=Rodadas?|Giro|4[º°o]|$)/i);
-            const spMatch = cleanText.match(/(?:Rodadas?\s*Especiais?|Giro\s*da\s*Sorte)[:\-\s]+(.{8,150})/i);
-
-            const prizes = [];
-            if (p1Match && p1Match[1].trim()) prizes.push({ label: '1º Prêmio', value: p1Match[1].trim() });
-            if (p2Match && p2Match[1].trim()) prizes.push({ label: '2º Prêmio', value: p2Match[1].trim() });
-            if (p3Match && p3Match[1].trim()) prizes.push({ label: '3º Prêmio', value: p3Match[1].trim() });
-            if (spMatch && spMatch[1].trim()) prizes.push({ label: 'Rodadas Especiais', value: spMatch[1].trim() });
-
-            if (prizes.length === 0) return null;
-
-            return {
-                drawDate: detectedDate || fallbackSundayStr,
-                drawTime: detectedTime,
-                prizes
-            };
-        }
-
-        async function fetchWithTimeout(url, timeoutMs = 6000) {
-            const controller = new AbortController();
-            const timer = setTimeout(() => controller.abort(), timeoutMs);
-            try {
-                const response = await fetch(url, { signal: controller.signal });
-                clearTimeout(timer);
-                if (!response.ok) return null;
-                return await response.text();
-            } catch (err) {
-                clearTimeout(timer);
-                return null;
-            }
-        }
-
-        async function autoSyncTrilegalResults() {
-            const { isSunday, todayStr, lastSundayStr } = getSaoPauloDateParts();
-
-            let savedData = null;
-            try {
-                const rawSaved = localStorage.getItem(TRILEGAL_RESULTS_KEY);
-                if (rawSaved) savedData = JSON.parse(rawSaved);
-            } catch (err) {}
-
-            // Regra de limpeza aos domingos:
-            // Se hoje for domingo e os dados salvos NÃO forem de hoje, zera imediatamente para aguardar o sorteio
-            if (isSunday && (!savedData || savedData.drawDate !== todayStr)) {
-                currentTrilegalState = {
-                    drawDate: todayStr,
-                    drawTime: 'Domingo • 09h00',
-                    prizes: [],
-                    source: 'vidatrilegal.com.br',
-                    isWaitingSunday: true
-                };
-                renderTrilegalCard();
-                setSyncStatus('waiting', 'Aguardando sorteio de hoje', 'POA • Metro • Litoral');
-            } else if (savedData && Array.isArray(savedData.prizes) && savedData.prizes.length > 0) {
-                currentTrilegalState = {
-                    drawDate: savedData.drawDate || lastSundayStr,
-                    drawTime: savedData.drawTime || 'Domingo • 09h00',
-                    prizes: savedData.prizes,
-                    source: savedData.source || 'vidatrilegal.com.br',
-                    isWaitingSunday: false
-                };
-                renderTrilegalCard();
-            } else {
-                currentTrilegalState = {
-                    drawDate: lastSundayStr,
-                    drawTime: 'Domingo • 09h00',
-                    prizes: [],
-                    source: 'vidatrilegal.com.br',
-                    isWaitingSunday: true
-                };
-                renderTrilegalCard();
-            }
-            // Busca automática em cascata incluindo o link oficial de resultados-desktop
-            setSyncStatus('loading', 'Buscando resultado oficial...', 'app.vidatrilegal.com.br');
-
-            const proxyEndpoints = [
-                'https://r.jina.ai/http://app.vidatrilegal.com.br/resultados-desktop',
-                'https://r.jina.ai/http://www.vidatrilegal.com.br/resultados/',
-                'https://r.jina.ai/http://www.vidatrilegal.com.br/',
-                `https://api.allorigins.win/raw?url=${encodeURIComponent('https://app.vidatrilegal.com.br/resultados-desktop')}`,
-                `https://corsproxy.io/?${encodeURIComponent('https://app.vidatrilegal.com.br/resultados-desktop')}`
-            ];
-
-            for (const endpoint of proxyEndpoints) {
-                const content = await fetchWithTimeout(endpoint, 6000);
-                const parsed = parseTrilegalContent(content, lastSundayStr);
-
-                if (parsed && parsed.prizes.length > 0) {
-                    // Se hoje é domingo, só publica automaticamente se a data extraída for de hoje
-                    if (isSunday && parsed.drawDate !== todayStr) {
-                        currentTrilegalState = {
-                            drawDate: todayStr,
-                            drawTime: 'Domingo • 09h00',
-                            prizes: [],
-                            source: 'vidatrilegal.com.br',
-                            isWaitingSunday: true
-                        };
-                        renderTrilegalCard();
-                        setSyncStatus('waiting', 'Aguardando publicação de hoje', 'Sorteio Domingo • 09h00');
-                        return;
-                    }
-
-                    currentTrilegalState = {
-                        drawDate: parsed.drawDate,
-                        drawTime: parsed.drawTime,
-                        prizes: parsed.prizes,
-                        source: 'vidatrilegal.com.br (Auto)',
-                        isWaitingSunday: false
-                    };
-                    renderTrilegalCard();
-                    setSyncStatus('ok', 'Atualizado automaticamente', 'vidatrilegal.com.br');
-
-                    try {
-                        localStorage.setItem(TRILEGAL_RESULTS_KEY, JSON.stringify(currentTrilegalState));
-                    } catch (err) {}
-                    return;
-                }
-            }
-
-            if (currentTrilegalState.prizes.length > 0 && !currentTrilegalState.isWaitingSunday) {
-                setSyncStatus('ok', 'Resultado da semana ativo', currentTrilegalState.source);
-            } else {
-                setSyncStatus('waiting', isSunday ? 'Aguardando resultado de hoje' : 'Use "Corrigir / Manual" para lançar', 'POA • Metro • Litoral');
-            }
-        }
-
-        window.addEventListener('DOMContentLoaded', autoSyncTrilegalResults);
-
-        // 5. Botão "Copiar p/ Postar"
-        const copyPostBtn = document.getElementById('copy-trilegal-post-btn');
-        const copyBtnText = document.getElementById('copy-trilegal-btn-text');
-
-        copyPostBtn.addEventListener('click', () => {
-            const lines = [
-                `🍀 *RESULTADO DA SEMANA — TRI LEGAL (POA, Região Metropolitana e Litoral)*`,
-                `📅 Sorteio: ${currentTrilegalState.drawDate} (${currentTrilegalState.drawTime})`,
-                ``
-            ];
-
-            if (currentTrilegalState.isWaitingSunday || currentTrilegalState.prizes.length === 0) {
-                lines.push(`⏳ Aguardando a divulgação oficial dos ganhadores de hoje!`);
-            } else {
-                currentTrilegalState.prizes.forEach(p => {
-                    lines.push(`🏆 *${p.label}:* ${p.value}`);
-                });
-            }
-
-            lines.push(``);
-            lines.push(`🔑 *CHAVEIRO KING KEYS PG — Atendimento 24 Horas & Ponto Oficial Tri Legal*`);
-            lines.push(`📍 Av. Principal da Ponta Grossa, 1110 (ao lado da Flora São Miguel) — POA`);
-            lines.push(`📲 Garanta seu próximo título pelo WhatsApp: (51) 98592-1775`);
-
-            const tempTextarea = document.createElement('textarea');
-            tempTextarea.value = lines.join('\n');
-            tempTextarea.style.position = 'fixed';
-            tempTextarea.style.opacity = '0';
-            document.body.appendChild(tempTextarea);
-            tempTextarea.select();
-            try {
-                document.execCommand('copy');
-                copyBtnText.textContent = 'Copiado p/ Postar!';
-                setTimeout(() => {
-                    copyBtnText.textContent = 'Copiar p/ Postar';
-                }, 2500);
-            } catch (err) {}
-            document.body.removeChild(tempTextarea);
-        });
-
-        // 6. Modal "Corrigir / Manual" 100% Funcional
-        const manualModal = document.getElementById('manual-trilegal-modal');
-        const openManualBtn = document.getElementById('open-manual-trilegal-btn');
-        const closeManualBtn = document.getElementById('close-manual-trilegal-btn');
-        const cancelManualBtn = document.getElementById('cancel-manual-trilegal-btn');
-        const manualForm = document.getElementById('manual-trilegal-form');
-        const parseRawPasteBtn = document.getElementById('parse-raw-paste-btn');
-        const clearTodayBtn = document.getElementById('clear-trilegal-today-btn');
-
-        function openManualModal() {
-            const spInfo = getSaoPauloDateParts();
-            document.getElementById('manual-draw-date').value = currentTrilegalState.drawDate || spInfo.todayStr;
-            document.getElementById('manual-draw-time').value = currentTrilegalState.drawTime || 'Domingo • 09h00';
-
-            const p1 = currentTrilegalState.prizes.find(p => p.label.includes('1º'));
-            const p2 = currentTrilegalState.prizes.find(p => p.label.includes('2º'));
-            const p3 = currentTrilegalState.prizes.find(p => p.label.includes('3º'));
-            const sp = currentTrilegalState.prizes.find(p => p.label.includes('Rodadas'));
-
-            document.getElementById('manual-prize-1').value = p1 ? p1.value : '';
-            document.getElementById('manual-prize-2').value = p2 ? p2.value : '';
-            document.getElementById('manual-prize-3').value = p3 ? p3.value : '';
-            document.getElementById('manual-prize-special').value = sp ? sp.value : '';
-            document.getElementById('manual-raw-paste').value = '';
-
-            manualModal.classList.remove('hidden');
-            manualModal.classList.add('flex');
-        }
-
-        function closeManualModal() {
-            manualModal.classList.add('hidden');
-            manualModal.classList.remove('flex');
-        }
-
-        openManualBtn.addEventListener('click', openManualModal);
-        closeManualBtn.addEventListener('click', closeManualModal);
-        cancelManualBtn.addEventListener('click', closeManualModal);
-
-        manualModal.addEventListener('click', (e) => {
-            if (e.target === manualModal) closeManualModal();
-        });
-
-        // Botão de extração inteligente ao colar texto bruto do site oficial
-        parseRawPasteBtn.addEventListener('click', () => {
-            const rawInput = document.getElementById('manual-raw-paste').value.trim();
-            if (!rawInput) return;
-
-            const spInfo = getSaoPauloDateParts();
-            const parsed = parseTrilegalContent(rawInput, spInfo.todayStr);
-            if (parsed) {
-                if (parsed.drawDate) document.getElementById('manual-draw-date').value = parsed.drawDate;
-                if (parsed.drawTime) document.getElementById('manual-draw-time').value = parsed.drawTime;
-
-                const p1 = parsed.prizes.find(p => p.label.includes('1º'));
-                const p2 = parsed.prizes.find(p => p.label.includes('2º'));
-                const p3 = parsed.prizes.find(p => p.label.includes('3º'));
-                const sp = parsed.prizes.find(p => p.label.includes('Rodadas'));
-
-                if (p1) document.getElementById('manual-prize-1').value = p1.value;
-                if (p2) document.getElementById('manual-prize-2').value = p2.value;
-                if (p3) document.getElementById('manual-prize-3').value = p3.value;
-                if (sp) document.getElementById('manual-prize-special').value = sp.value;
-            }
-        });
-
-        // Botão para zerar manualmente e voltar ao modo de espera
-        clearTodayBtn.addEventListener('click', () => {
-            const spInfo = getSaoPauloDateParts();
-            currentTrilegalState = {
-                drawDate: spInfo.todayStr,
-                drawTime: 'Domingo • 09h00',
-                prizes: [],
-                source: 'Aguardando sorteio',
-                isWaitingSunday: true
-            };
-            try {
-                localStorage.setItem(TRILEGAL_RESULTS_KEY, JSON.stringify(currentTrilegalState));
-            } catch (err) {}
-            renderTrilegalCard();
-            setSyncStatus('waiting', 'Aguardando sorteio de hoje', 'POA • Metro • Litoral');
-            closeManualModal();
-        });
-
-        // Salvar resultado editado manualmente
-        manualForm.addEventListener('submit', (e) => {
-            e.preventDefault();
-            const spInfo = getSaoPauloDateParts();
-            const dateVal = document.getElementById('manual-draw-date').value.trim() || spInfo.todayStr;
-            const timeVal = document.getElementById('manual-draw-time').value.trim() || 'Domingo • 09h00';
-
-            const v1 = document.getElementById('manual-prize-1').value.trim();
-            const v2 = document.getElementById('manual-prize-2').value.trim();
-            const v3 = document.getElementById('manual-prize-3').value.trim();
-            const vSp = document.getElementById('manual-prize-special').value.trim();
-
-            const newPrizes = [];
-            if (v1) newPrizes.push({ label: '1º Prêmio', value: v1 });
-            if (v2) newPrizes.push({ label: '2º Prêmio', value: v2 });
-            if (v3) newPrizes.push({ label: '3º Prêmio', value: v3 });
-            if (vSp) newPrizes.push({ label: 'Rodadas Especiais', value: vSp });
-
-            currentTrilegalState = {
-                drawDate: dateVal,
-                drawTime: timeVal,
-                prizes: newPrizes,
-                source: 'Atualizado manualmente',
-                isWaitingSunday: newPrizes.length === 0
-            };
-
-            try {
-                localStorage.setItem(TRILEGAL_RESULTS_KEY, JSON.stringify(currentTrilegalState));
-            } catch (err) {}
-
-            renderTrilegalCard();
-            setSyncStatus(
-                newPrizes.length > 0 ? 'ok' : 'waiting',
-                newPrizes.length > 0 ? 'Resultado publicado' : 'Aguardando sorteio',
-                'Atualizado manualmente'
-            );
-            closeManualModal();
-        });
-
-        // 7. Filtro de Serviços e Envio para WhatsApp
-        function filterServices(category) {
-            const tabs = document.querySelectorAll('.service-tab');
-            const cards = document.querySelectorAll('.service-card');
-
-            tabs.forEach(tab => {
-                if (tab.getAttribute('data-filter') === category) {
-                    tab.classList.remove('bg-surfaceLight', 'text-gray-300', 'border', 'border-white/10');
-                    tab.classList.add('bg-gold', 'text-obsidian', 'font-extrabold');
-                } else {
-                    tab.classList.remove('bg-gold', 'text-obsidian', 'font-extrabold');
-                    tab.classList.add('bg-surfaceLight', 'text-gray-300', 'border', 'border-white/10');
-                }
-            });
-
-            cards.forEach(card => {
-                if (category === 'all' || card.getAttribute('data-category') === category) {
-                    card.classList.remove('hidden');
-                } else {
-                    card.classList.add('hidden');
-                }
-            });
-        }
-
-        function selectServiceForQuote(serviceValue) {
-            const selectEl = document.getElementById('quote-service');
-            if (selectEl) selectEl.value = serviceValue;
-            const formSection = document.getElementById('orcamento');
-            if (formSection) formSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-
-        document.getElementById('whatsapp-quote-form').addEventListener('submit', (e) => {
-            e.preventDefault();
-            const service = document.getElementById('quote-service').value;
-            const neighborhood = document.getElementById('quote-neighborhood').value.trim();
-            const details = document.getElementById('quote-details').value.trim();
-
-            const msgLines = [
-                `Olá *Chaveiro King Keys PG*! Vim pelo site e gostaria de atendimento:`,
-                ``,
-                `*Serviço:* ${service}`
-            ];
-
-            if (neighborhood) msgLines.push(`*Bairro:* ${neighborhood}`);
-            if (details) msgLines.push(`*Detalhes:* ${details}`);
-
-            const waUrl = `https://wa.me/5551985921775?text=${encodeURIComponent(msgLines.join('\n'))}`;
-            window.open(waUrl, '_blank', 'noopener,noreferrer');
-        });
-    </script>
+      ]
+    };
+
+    const blob = new Blob([JSON.stringify(manifestData)], { type: "application/json" });
+    const manifestURL = URL.createObjectURL(blob);
+    const linkEl = document.createElement("link");
+    linkEl.rel = "manifest";
+    linkEl.href = manifestURL;
+    document.head.appendChild(linkEl);
+  </script>
 </body>
 </html>
