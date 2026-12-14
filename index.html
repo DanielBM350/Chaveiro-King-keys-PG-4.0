@@ -1,4 +1,4 @@
-'''CHAMA NO WHATSAPP 5198592-1775 E CRIE SEU SITE!🤠
+chame no WhatsApp para criar seu site!🤠
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
@@ -46,7 +46,6 @@
     .gold-gradient:hover {
       background: linear-gradient(135deg, #fde047 0%, #eab308 100%);
     }
-    /* Animação suave para mensagens */
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(-6px); }
       to { opacity: 1; transform: translateY(0); }
@@ -59,20 +58,22 @@
 <body class="min-h-screen pb-24">
 
   <!-- Toast de Notificação (Substitui alert) -->
-  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 hidden bg-emerald-600 text-white px-5 py-3 rounded-full shadow-2xl font-semibold text-sm flex items-center gap-2 border border-emerald-400/40">
+  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 hidden bg-emerald-600 text-white px-5 py-3 rounded-full shadow-2xl font-semibold text-sm flex items-center gap-2 border border-emerald-400/40 max-w-[92vw]">
     <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
-    <span id="toastMsg">Texto copiado!</span>
+    <span id="toastMsg" class="truncate">Texto copiado!</span>
   </div>
 
-  <!-- Container Principal (Largura expandida e sem margens laterais no mobile) -->
-  <main class="w-full max-w-2xl mx-auto px-0 sm:px-4 pt-0 sm:pt-4 space-y-4">
+  <!-- ===================================================================== -->
+  <!-- VISÃO 1: PÁGINA PRINCIPAL (INÍCIO)                                    -->
+  <!-- ===================================================================== -->
+  <main id="viewHome" class="w-full max-w-2xl mx-auto px-0 sm:px-4 pt-0 sm:pt-4 space-y-4">
 
-    <!-- 1. CABEÇALHO PRINCIPAL DO CHAVEIRO KING KEYS PG (RESTAURADO NO TOPO) -->
-    <header class="bg-gradient-to-br from-[#12151e] via-[#171c2b] to-[#0f172a] p-4 sm:p-5 rounded-none sm:rounded-3xl border-b sm:border border-amber-400/30 shadow-2xl space-y-3.5">
+    <!-- 1. CABEÇALHO PRINCIPAL DO CHAVEIRO KING KEYS PG (NO TOPO ABSOLUTO) -->
+    <header class="bg-gradient-to-br from-[#12151e] via-[#171c2b] to-[#0f172a] p-4 sm:p-5 rounded-none sm:rounded-3xl border-x-0 border-t-0 border-b sm:border border-amber-400/30 shadow-2xl space-y-3.5">
       <div class="overflow-hidden rounded-2xl border border-white/10 shadow-lg bg-slate-900">
         <img
           id="heroCoverImg"
-          src="PSX_20261213_213818.jpg"
+          src="./PSX_20261213_213818.jpg"
           alt="Chaveiro King Keys PG"
           class="w-full h-auto max-h-72 object-cover block"
         />
@@ -84,7 +85,7 @@
             🔑 Chaveiro King Keys PG
           </span>
           <span class="inline-flex items-center gap-1 text-[11px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-2.5 py-1 rounded-full">
-            ⚡ Atendimento Rápido
+            ⚡ Ponta Grossa & Zona Sul
           </span>
         </div>
 
@@ -92,7 +93,7 @@
           Chaveiro King Keys PG
         </h1>
         <p class="text-sm text-slate-300 leading-relaxed">
-          Soluções completas em chaveiro residencial e automotivo, aberturas 24h, fechaduras, controles, tags, reformas, pinturas, Uber particular e tele-entrega na Ponta Grossa e Zona Sul.
+          Atendimento rápido e especializado na Ponta Grossa e toda a Zona Sul de Porto Alegre: aberturas 24h, chaves automotivas, fechaduras, controles, tags, reformas, pinturas, Uber particular e tele-entrega.
         </p>
       </div>
 
@@ -110,7 +111,7 @@
       </div>
 
       <!-- Endereço e Referência no Topo -->
-      <div class="bg-black/40 border border-white/10 rounded-2xl p-3 text-center space-y-2">
+      <div class="bg-black/45 border border-white/10 rounded-2xl p-3 text-center space-y-2">
         <div class="flex items-center justify-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-200">
           <svg class="w-4 h-4 text-amber-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/></svg>
           <span>Av. Principal da Ponta Grossa, 1110 - Ponta Grossa, Porto Alegre - RS</span>
@@ -121,62 +122,58 @@
       </div>
     </header>
 
-    <!-- 2. CARTÃO RESULTADO SEMANAL - TRI LEGAL (LOGO ABAIXO DO CABEÇALHO DO CHAVEIRO) -->
-    <section class="bg-[#12151e] p-1.5 sm:p-2.5 rounded-none sm:rounded-3xl border-y sm:border border-white/10 shadow-2xl">
-      <div class="bg-white text-slate-900 rounded-xl sm:rounded-2xl p-3.5 sm:p-4 shadow-inner">
+    <!-- 2. CARTÃO RESULTADO SEMANAL - TRI LEGAL (LOGO ABAIXO DO CABEÇALHO) -->
+    <section class="bg-[#12151e] p-2 sm:p-3 rounded-none sm:rounded-3xl border-x-0 border-y sm:border border-white/10 shadow-2xl">
+      <div class="bg-white text-slate-900 rounded-2xl p-3.5 sm:p-4 shadow-inner">
         
-        <!-- Cabeçalho com Mascote/Logo Tri Legal Reduzido -->
+        <!-- Cabeçalho com Mascote/Logo Tri Legal Compacto (36x36px) -->
         <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
           <div class="flex items-center gap-2.5">
-            <!-- Bonequinho/Mascote Trevo Tri Legal compacto (w-9 h-9) -->
             <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-green-700 flex items-center justify-center shadow-sm shrink-0 relative border border-amber-300">
               <svg class="w-6 h-6 text-white" viewBox="0 0 36 36" fill="none">
-                <!-- Folhas do Trevo -->
                 <circle cx="18" cy="10" r="5.5" fill="#fde047"/>
                 <circle cx="11" cy="17" r="5.5" fill="#ffffff"/>
                 <circle cx="25" cy="17" r="5.5" fill="#ffffff"/>
                 <circle cx="18" cy="23" r="5.5" fill="#fde047"/>
-                <!-- Rostinho simpático do bonequinho -->
                 <circle cx="16" cy="16.5" r="1.1" fill="#064e3b"/>
                 <circle cx="20" cy="16.5" r="1.1" fill="#064e3b"/>
                 <path d="M16 19.2C16.8 20.2 19.2 20.2 20 19.2" stroke="#064e3b" stroke-width="1.3" stroke-linecap="round"/>
-                <!-- Caule -->
                 <path d="M18 28V32" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
               </svg>
             </div>
             <div>
               <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">Sorteio Oficial RS</span>
-              <h1 class="text-base font-black text-slate-900 leading-tight mt-0.5">Resultado Semanal - Tri Legal</h1>
+              <h2 class="text-base font-black text-slate-900 leading-tight mt-0.5">Resultado Semanal — Tri Legal</h2>
             </div>
           </div>
 
-          <!-- Botão Atualizar Manualmente -->
-          <button onclick="carregarGanhadores(true)" title="Atualizar resultados" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition active:scale-95">
+          <!-- Botão Atualizar Leitura Automática -->
+          <button onclick="carregarGanhadores(true, true)" title="Ler novamente do link oficial" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition active:scale-95">
             <svg id="refreshIcon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
           </button>
         </div>
 
         <!-- Linha de Data e Horário -->
         <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 mt-2.5 font-medium">
-          <div>Data: <strong id="sorteioData" class="text-slate-900">Domingo • Atualizado</strong></div>
+          <div>Data: <strong id="sorteioData" class="text-slate-900">--/--/----</strong></div>
           <div>Horário: <strong class="text-slate-900">Domingo • 09h00</strong></div>
         </div>
 
         <!-- Badge de Status -->
-        <div class="mt-2.5 flex items-center justify-between">
+        <div class="mt-2.5 flex flex-wrap items-center justify-between gap-1.5">
           <span id="statusBadge" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-800">
             <svg class="w-3.5 h-3.5 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
-            Sincronizando ganhadores...
+            Lendo resultados...
           </span>
-          <span class="text-[11px] text-slate-400 font-medium">Porto Alegre & Região</span>
+          <span class="text-[11px] text-slate-500 font-medium">Porto Alegre & Região</span>
         </div>
 
-        <!-- Área de Exibição dos Ganhadores (Substitui a caixa cinza vazia) -->
-        <div id="ganhadoresBox" class="mt-3 bg-slate-100/90 border border-slate-200 rounded-xl p-3 text-xs text-slate-800 space-y-2 max-h-60 overflow-y-auto">
+        <!-- Área de Exibição dos Ganhadores -->
+        <div id="ganhadoresBox" class="mt-3 bg-slate-100/95 border border-slate-200 rounded-xl p-3 text-xs text-slate-800 space-y-1.5 max-h-64 overflow-y-auto">
           <!-- Preenchido via JavaScript -->
         </div>
 
-        <!-- 3 Botões de Ação do Painel -->
+        <!-- 3 Botões Principais do Painel -->
         <div class="grid grid-cols-3 gap-2 mt-3">
           <!-- Copiar p/ Postar -->
           <button onclick="copiarResultado()" class="bg-[#058250] hover:bg-[#046c42] text-white rounded-xl py-2.5 px-2 font-bold text-xs flex items-center justify-center gap-1.5 shadow-sm transition active:scale-95">
@@ -184,11 +181,11 @@
             <span class="leading-tight text-left">Copiar<br/>p/ Postar</span>
           </button>
 
-          <!-- Abrir Resultados -->
-          <a href="https://www.vidatrilegal.com.br/resultados" target="_blank" rel="noopener noreferrer" class="bg-slate-100 hover:bg-slate-200 text-slate-800 border border-slate-200 rounded-xl py-2.5 px-2 font-bold text-xs flex items-center justify-center gap-1.5 transition active:scale-95">
-            <span class="leading-tight text-left">Abrir<br/>Resultados</span>
-            <svg class="w-3.5 h-3.5 shrink-0 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-          </a>
+          <!-- Página de Resultados (Abre visão dedicada no próprio site) -->
+          <button onclick="abrirPaginaResultados()" class="bg-blue-600 hover:bg-blue-700 text-white rounded-xl py-2.5 px-2 font-bold text-xs flex items-center justify-center gap-1.5 shadow-sm transition active:scale-95">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+            <span class="leading-tight text-left">Página de<br/>Resultados</span>
+          </button>
 
           <!-- Corrigir / Manual -->
           <button onclick="abrirModalManual()" class="bg-[#fef08a] hover:bg-[#fde047] text-amber-950 border border-amber-300 rounded-xl py-2.5 px-2 font-bold text-xs flex items-center justify-center gap-1.5 transition active:scale-95">
@@ -210,22 +207,22 @@
         </p>
       </div>
 
-      <!-- Grade Completa de Serviços -->
+      <!-- Grade Completa dos 8 Serviços -->
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
           <div class="flex items-center gap-2.5 mb-1.5">
             <span class="w-8 h-8 rounded-lg bg-amber-500/15 text-amber-400 flex items-center justify-center font-bold">🔑</span>
             <h3 class="font-bold text-white text-sm">Aberturas 24h</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Abertura técnica de residências, comércios, automóveis e cadeados sem danos.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Abertura rápida de carros, portas residenciais, comércios e portões sem danos.</p>
         </div>
 
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
           <div class="flex items-center gap-2.5 mb-1.5">
             <span class="w-8 h-8 rounded-lg bg-blue-500/15 text-blue-400 flex items-center justify-center font-bold">🚗</span>
-            <h3 class="font-bold text-white text-sm">Chaves Automotivas</h3>
+            <h3 class="font-bold text-white text-sm">Chaves Automotivas & Transponders</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Cópias codificadas, telecomandos, troca de carcaças e confecção pela fechadura.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Cópias codificadas, programação de transponders, telecomandos e confecção pela fechadura.</p>
         </div>
 
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
@@ -233,23 +230,23 @@
             <span class="w-8 h-8 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center font-bold">🏠</span>
             <h3 class="font-bold text-white text-sm">Fechaduras & Cilindros</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Instalação, manutenção, troca de segredo e fechaduras digitais/eletrônicas.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Troca, instalação, manutenção de cilindros, segredos e fechaduras residenciais/comerciais.</p>
         </div>
 
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
           <div class="flex items-center gap-2.5 mb-1.5">
             <span class="w-8 h-8 rounded-lg bg-purple-500/15 text-purple-400 flex items-center justify-center font-bold">📡</span>
-            <h3 class="font-bold text-white text-sm">Controles & Tags</h3>
+            <h3 class="font-bold text-white text-sm">Controles & Tags de Acesso</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Clonagem e configuração de controles de portão eletrônico e tags de condomínio.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Configuração e cópia de controles de portão eletrônico e gravação de tags de condomínio.</p>
         </div>
 
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
           <div class="flex items-center gap-2.5 mb-1.5">
             <span class="w-8 h-8 rounded-lg bg-orange-500/15 text-orange-400 flex items-center justify-center font-bold">🛠️</span>
-            <h3 class="font-bold text-white text-sm">Marido de Aluguel & Reformas</h3>
+            <h3 class="font-bold text-white text-sm">Marido de Aluguel & Reformas em Geral</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Reformas em geral, pequenos reparos elétricos, hidráulicos e instalações residenciais.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Reformas em geral, pequenos reparos elétricos, hidráulicos e instalações sob medida.</p>
         </div>
 
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
@@ -257,7 +254,7 @@
             <span class="w-8 h-8 rounded-lg bg-pink-500/15 text-pink-400 flex items-center justify-center font-bold">🎨</span>
             <h3 class="font-bold text-white text-sm">Pinturas, Marmorização & Cimento Queimado</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Pintura geral e acabamentos decorativos modernos em paredes internas e externas.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Pintura geral e efeitos decorativos sofisticados em paredes internas e externas.</p>
         </div>
 
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
@@ -265,61 +262,168 @@
             <span class="w-8 h-8 rounded-lg bg-cyan-500/15 text-cyan-400 flex items-center justify-center font-bold">🚘</span>
             <h3 class="font-bold text-white text-sm">Uber Particular</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Viagens e deslocamentos particulares agendados com conforto e pontualidade.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Viagens e deslocamentos na Ponta Grossa e Zona Sul com conforto, segurança e pontualidade.</p>
         </div>
 
         <div class="bg-[#12151e] border border-white/10 rounded-2xl p-4 hover:border-amber-400/40 transition">
           <div class="flex items-center gap-2.5 mb-1.5">
             <span class="w-8 h-8 rounded-lg bg-yellow-500/15 text-yellow-400 flex items-center justify-center font-bold">📦</span>
-            <h3 class="font-bold text-white text-sm">Tele-Entrega de Compras</h3>
+            <h3 class="font-bold text-white text-sm">Tele-Entrega de Compras e Encomendas</h3>
           </div>
-          <p class="text-xs text-slate-400 leading-relaxed">Busca e entrega rápida de compras, chaves e encomendas na região.</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Busca e entrega ágil de compras, chaves e encomendas na região sob solicitação.</p>
         </div>
       </div>
 
       <!-- Botão Instalar App PWA (aparece se disponível no navegador) -->
       <div id="pwaInstallContainer" class="hidden pt-2">
-        <button onclick="instalarPWA()" class="w-full py-3 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-400/30 font-bold text-xs flex items-center justify-center gap-2 transition">
+        <button onclick="instalarPWA()" class="w-full py-3.5 px-4 rounded-2xl bg-gradient-to-r from-purple-700 to-blue-700 hover:from-purple-600 hover:to-blue-600 text-white border border-amber-400/40 font-bold text-xs flex items-center justify-center gap-2 shadow-lg transition">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-          Instalar Aplicativo no Celular
+          Instalar Aplicativo na Tela Inicial
         </button>
       </div>
     </section>
 
   </main>
 
+  <!-- ===================================================================== -->
+  <!-- VISÃO 2: PÁGINA DEDICADA DE RESULTADOS (#resultados)                  -->
+  <!-- ===================================================================== -->
+  <section id="viewResultados" class="hidden w-full max-w-2xl mx-auto px-0 sm:px-4 pt-0 sm:pt-4 space-y-4">
+    <!-- Barra Superior da Página de Resultados -->
+    <div class="bg-gradient-to-r from-[#12151e] via-[#1b2234] to-[#12151e] p-4 rounded-none sm:rounded-3xl border-x-0 border-t-0 border-b sm:border border-amber-400/30 shadow-xl flex items-center justify-between gap-2">
+      <button onclick="voltarAoInicio()" class="inline-flex items-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-amber-300 border border-amber-400/30 px-3.5 py-2 rounded-xl text-xs font-extrabold transition active:scale-95">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M15 19l-7-7 7-7"></path></svg>
+        Voltar ao Início
+      </button>
+      <div class="text-right">
+        <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400 block">Chaveiro King Keys PG</span>
+        <span class="text-xs font-bold text-white">Painel Completo Tri Legal</span>
+      </div>
+    </div>
+
+    <!-- Cartão Completo dos Resultados na Nossa Própria Página -->
+    <div class="bg-[#12151e] p-2 sm:p-3 rounded-none sm:rounded-3xl border-x-0 border-y sm:border border-white/10 shadow-2xl">
+      <div class="bg-white text-slate-900 rounded-2xl p-4 sm:p-5 space-y-4">
+        <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-green-700 flex items-center justify-center shadow-sm shrink-0 border border-amber-300">
+              <svg class="w-6 h-6 text-white" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="10" r="5.5" fill="#fde047"/>
+                <circle cx="11" cy="17" r="5.5" fill="#ffffff"/>
+                <circle cx="25" cy="17" r="5.5" fill="#ffffff"/>
+                <circle cx="18" cy="23" r="5.5" fill="#fde047"/>
+                <circle cx="16" cy="16.5" r="1.1" fill="#064e3b"/>
+                <circle cx="20" cy="16.5" r="1.1" fill="#064e3b"/>
+                <path d="M16 19.2C16.8 20.2 19.2 20.2 20 19.2" stroke="#064e3b" stroke-width="1.3" stroke-linecap="round"/>
+                <path d="M18 28V32" stroke="#fde047" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <h1 class="text-lg font-black text-slate-900 leading-tight">Resultados Tri Legal RS</h1>
+              <p class="text-xs text-slate-500">Consulta atualizada em <strong id="sorteioDataFull" class="text-slate-800">--/--/----</strong></p>
+            </div>
+          </div>
+
+          <button onclick="carregarGanhadores(true, true)" class="inline-flex items-center gap-1.5 bg-emerald-100 hover:bg-emerald-200 text-emerald-900 px-3 py-2 rounded-xl text-xs font-extrabold transition active:scale-95">
+            <svg id="refreshIconFull" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+            Atualizar
+          </button>
+        </div>
+
+        <!-- Status da Leitura -->
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span id="statusBadgeFull" class="inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">
+            ✓ Pronto para consulta e compartilhamento
+          </span>
+          <span class="text-[11px] text-slate-400 truncate max-w-[220px]" id="fonteLinkLabel">app.vidatrilegal.com.br</span>
+        </div>
+
+        <!-- Quadro Expandido com o Resultado Completo -->
+        <div id="ganhadoresBoxFull" class="bg-slate-100 border border-slate-200 rounded-2xl p-4 text-xs sm:text-sm text-slate-800 space-y-2 min-h-[220px] max-h-[60vh] overflow-y-auto">
+          <!-- Sincronizado automaticamente com o estado atual -->
+        </div>
+
+        <!-- Ações da Página Dedicada -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+          <button onclick="copiarResultado()" class="bg-[#058250] hover:bg-[#046c42] text-white rounded-xl py-3 px-4 font-extrabold text-sm flex items-center justify-center gap-2 shadow-md transition active:scale-95">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+            Copiar Resultado p/ Postar
+          </button>
+
+          <button onclick="abrirModalManual()" class="bg-[#fef08a] hover:bg-[#fde047] text-amber-950 border border-amber-300 rounded-xl py-3 px-4 font-extrabold text-sm flex items-center justify-center gap-2 transition active:scale-95">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+            Editar / Ler Link Manualmente
+          </button>
+        </div>
+
+        <!-- Botão Discreto para Abrir o Site Oficial Externo caso o Navegador Bloqueie Leitura -->
+        <div class="pt-2 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+          <span class="text-[11px] text-slate-500">Deseja conferir diretamente no portal oficial?</span>
+          <a id="btnAbrirExternoDiscreto" href="https://app.vidatrilegal.com.br/resultados-desktop" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[11px] font-bold text-slate-600 hover:text-blue-600 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg transition">
+            <span>Abrir site oficial externo</span>
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Botão Flutuante WhatsApp -->
   <a href="https://wa.me/5551985921775?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20Chaveiro%20King%20Keys%20PG." target="_blank" rel="noopener noreferrer" aria-label="Chamar no WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-slate-950 shadow-2xl flex items-center justify-center transition transform hover:scale-105 active:scale-95">
     <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.546 20.2a1 1 0 001.254 1.254l3.032-.892A9.958 9.958 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
   </a>
 
-  <!-- Modal para Edição Manual dos Resultados -->
-  <div id="modalManual" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+  <!-- Modal para Edição Manual e Leitura do Link -->
+  <div id="modalManual" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-[#12151e] border border-white/15 rounded-2xl max-w-md w-full p-5 space-y-4 shadow-2xl">
       <div class="flex items-center justify-between">
-        <h3 class="text-base font-bold text-white">Editar / Colar Resultado Manual</h3>
-        <button onclick="fecharModalManual()" class="text-slate-400 hover:text-white p-1">✕</button>
+        <h3 class="text-base font-bold text-white">Corrigir / Ler Link do Tri Legal</h3>
+        <button onclick="fecharModalManual()" class="text-slate-400 hover:text-white p-1 text-lg">✕</button>
       </div>
-      <p class="text-xs text-slate-400">Cole ou edite abaixo o texto dos ganhadores para atualizar o painel e copiar pronto para postar:</p>
-      <textarea id="manualInput" rows="7" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-3 text-xs text-white focus:outline-none focus:border-amber-400"></textarea>
+
+      <!-- Campo do Link Desktop -->
+      <div class="space-y-1.5">
+        <label for="manualUrlInput" class="block text-xs font-bold text-amber-300">Link dos Resultados (Desktop):</label>
+        <div class="flex gap-2">
+          <input id="manualUrlInput" type="url" placeholder="https://app.vidatrilegal.com.br/resultados-desktop" class="flex-1 bg-slate-900 border border-slate-700 rounded-xl px-3 py-2.5 text-xs text-white focus:outline-none focus:border-amber-400" />
+          <button type="button" onclick="lerDoLinkModal()" class="bg-blue-600 hover:bg-blue-500 text-white px-3 py-2.5 rounded-xl text-xs font-extrabold shrink-0 transition active:scale-95">
+            Ler do Link Agora
+          </button>
+        </div>
+        <p class="text-[11px] text-slate-400">Extrai automaticamente os ganhadores do endereço acima e publica no site.</p>
+      </div>
+
+      <!-- Campo de Texto Manual -->
+      <div class="space-y-1.5">
+        <label for="manualInput" class="block text-xs font-bold text-slate-300">Texto dos Ganhadores (Carregado ou Editado):</label>
+        <textarea id="manualInput" rows="6" class="w-full bg-slate-900 border border-slate-700 rounded-xl p-3 text-xs text-white focus:outline-none focus:border-amber-400"></textarea>
+      </div>
+
       <div class="flex justify-end gap-2">
-        <button onclick="fecharModalManual()" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold">Cancelar</button>
-        <button onclick="salvarManual()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">Salvar no Painel</button>
+        <button onclick="fecharModalManual()" class="px-4 py-2.5 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold">Cancelar</button>
+        <button onclick="salvarManual()" class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold">Salvar no Site</button>
       </div>
     </div>
   </div>
 
   <script>
-    // Texto padrão imediato (evita tela cinza vazia se o proxy externo bloquear)
+    const URL_TRI_LEGAL_PADRAO = 'https://app.vidatrilegal.com.br/resultados-desktop';
+    let urlTriLegalAtual = localStorage.getItem('tri_legal_url') || URL_TRI_LEGAL_PADRAO;
+
+    if (!urlTriLegalAtual || urlTriLegalAtual === 'https://www.vidatrilegal.com.br/resultados') {
+      urlTriLegalAtual = URL_TRI_LEGAL_PADRAO;
+      localStorage.setItem('tri_legal_url', URL_TRI_LEGAL_PADRAO);
+    }
+
     const RESULTADO_PADRAO = `🍀 RESULTADO TRI LEGAL - PORTO ALEGRE E REGIÃO 🍀
 📍 Chaveiro King Keys PG (Ponto Oficial)
 
-🏆 1º Prêmio: Confira as dezenas e ganhadores no botão "Abrir Resultados"
+🏆 1º Prêmio: Confira os ganhadores e dezenas sorteados
 🏆 2º Prêmio: Sorteio realizado Domingo às 09h00
 🏆 3º Prêmio: Prêmio Principal + Rodada Especial
 🎁 20 Rodadas Especiais: Consulte seu certificado!
 
-📲 Garanta seu Tri Legal para o próximo domingo pelo WhatsApp: (51) 98592-1775
+📲 Garanta seu Tri Legal pelo WhatsApp: (51) 98592-1775
 📌 Av. Principal da Ponta Grossa, 1110 (Ao lado da Flora São Miguel)`;
 
     let textoAtualGanhadores = localStorage.getItem('tri_legal_custom') || RESULTADO_PADRAO;
@@ -327,81 +431,215 @@
     function mostrarToast(msg) {
       const toast = document.getElementById('toast');
       const toastMsg = document.getElementById('toastMsg');
+      if (!toast || !toastMsg) return;
       toastMsg.textContent = msg;
       toast.classList.remove('hidden');
       toast.classList.add('toast-anim');
       setTimeout(() => {
         toast.classList.add('hidden');
-      }, 2800);
+      }, 3000);
     }
 
-    function renderizarCaixa(texto, statusTipo = 'ok', statusTexto = 'Pronto para consulta e postagem') {
-      const box = document.getElementById('ganhadoresBox');
-      const badge = document.getElementById('statusBadge');
+    function escaparHtml(str) {
+      return str
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
 
-      // Formata linhas com destaque visual
+    function renderizarCaixa(texto, statusTipo, statusTexto) {
+      const caixas = [
+        document.getElementById('ganhadoresBox'),
+        document.getElementById('ganhadoresBoxFull')
+      ];
+      const badges = [
+        document.getElementById('statusBadge'),
+        document.getElementById('statusBadgeFull')
+      ];
+
       const linhas = texto.split('\n').filter(l => l.trim() !== '');
-      box.innerHTML = linhas.map(linha => {
-        const destaque = linha.includes('🏆') || linha.includes('1º') || linha.includes('2º') || linha.includes('3º') || linha.includes('🍀');
-        return `<div class="${destaque ? 'font-bold text-slate-900 bg-white px-2.5 py-1.5 rounded-lg border border-slate-200/80 shadow-2xs' : 'text-slate-700 px-1'}">${linha}</div>`;
+      const htmlLinhas = linhas.map(linha => {
+        const segura = escaparHtml(linha);
+        if (/🏆|1º|2º|3º|pr[êe]mio|ganhador|certificado/i.test(linha)) {
+          return `<div class="bg-white border border-slate-200/80 rounded-lg px-2.5 py-1.5 font-semibold text-slate-900 shadow-2xs">${segura}</div>`;
+        }
+        return `<div class="leading-relaxed text-slate-700">${segura}</div>`;
       }).join('');
 
-      if (statusTipo === 'ok') {
-        badge.className = 'inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800';
-        badge.innerHTML = `<span>●</span> ${statusTexto}`;
-      } else {
-        badge.className = 'inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-800';
-        badge.innerHTML = `<span>⚡</span> ${statusTexto}`;
+      caixas.forEach(box => {
+        if (box) box.innerHTML = htmlLinhas;
+      });
+
+      badges.forEach(badge => {
+        if (!badge) return;
+        if (statusTipo === 'loading') {
+          badge.className = 'inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-amber-100 text-amber-800';
+          badge.innerHTML = `<svg class="w-3.5 h-3.5 animate-spin" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg> ${escaparHtml(statusTexto)}`;
+        } else if (statusTipo === 'ok') {
+          badge.className = 'inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800';
+          badge.textContent = `✓ ${statusTexto}`;
+        } else {
+          badge.className = 'inline-flex items-center gap-1.5 text-xs font-bold px-3 py-1 rounded-full bg-blue-100 text-blue-800';
+          badge.textContent = `ℹ ${statusTexto}`;
+        }
+      });
+
+      const btnExterno = document.getElementById('btnAbrirExternoDiscreto');
+      if (btnExterno) btnExterno.href = urlTriLegalAtual;
+
+      const fonteLabel = document.getElementById('fonteLinkLabel');
+      if (fonteLabel) {
+        try {
+          fonteLabel.textContent = new URL(urlTriLegalAtual).hostname;
+        } catch (e) {
+          fonteLabel.textContent = urlTriLegalAtual;
+        }
       }
     }
 
-    // Busca com timeout e fallback automático para nunca travar em "Verificando..."
-    async function carregarGanhadores(forcarToast = false) {
-      const icon = document.getElementById('refreshIcon');
-      if (icon) icon.classList.add('animate-spin');
+    // Extrai linhas relevantes de ganhadores e prêmios a partir de texto bruto ou HTML
+    function extrairResultadosDoConteudo(conteudoBruto) {
+      let textoLimpo = conteudoBruto;
+      if (/<html|<body|<div|<p/i.test(conteudoBruto)) {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(conteudoBruto, 'text/html');
+        textoLimpo = doc.body ? doc.body.innerText : conteudoBruto;
+      }
 
-      // Renderiza imediatamente o conteúdo salvo/padrão para zero espera
-      renderizarCaixa(textoAtualGanhadores, 'ok', 'Atualizado • Pronto p/ Postar');
+      // Remove markdown excessivo se vier do r.jina.ai
+      const linhas = textoLimpo
+        .split('\n')
+        .map(l => l.replace(/[#*`>|]/g, ' ').replace(/\s+/g, ' ').trim())
+        .filter(l => l.length >= 5 && l.length <= 160);
 
-      try {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 4500);
+      // Tenta detectar a data do sorteio no conteúdo
+      const matchData = textoLimpo.match(/\b(\d{2}\/\d{2}\/\d{4})\b/);
+      if (matchData && matchData[1]) {
+        const d1 = document.getElementById('sorteioData');
+        const d2 = document.getElementById('sorteioDataFull');
+        if (d1) d1.textContent = matchData[1];
+        if (d2) d2.textContent = matchData[1];
+      }
 
-        const targetUrl = encodeURIComponent('https://www.vidatrilegal.com.br/resultados');
-        const res = await fetch(`https://api.allorigins.win/get?url=${targetUrl}`, { signal: controller.signal });
-        clearTimeout(timeoutId);
+      const relevantes = linhas.filter(l =>
+        /pr[êe]mio|ganhador|contemplad|cidade|bairro|certificado|sorteio|rodada|t[íi]tulo|dezena|ed[íi][çc][ãa]o|r\$\s*\d/i.test(l)
+      );
 
-        if (res.ok) {
+      // Remove duplicadas preservando ordem
+      const unicas = [...new Set(relevantes)].slice(0, 18);
+      return unicas;
+    }
+
+    // Leitura automática usando múltiplas rotas (r.jina.ai + allorigins + corsproxy)
+    async function carregarGanhadores(forcarToast = false, forcarSobrescrever = false) {
+      const icons = [document.getElementById('refreshIcon'), document.getElementById('refreshIconFull')];
+      icons.forEach(ic => ic && ic.classList.add('animate-spin'));
+
+      // Exibe imediatamente o que já existe para nunca travar em caixa vazia
+      renderizarCaixa(textoAtualGanhadores, 'loading', 'Lendo resultados do link oficial...');
+
+      const urlLimpa = urlTriLegalAtual.replace(/^https?:\/\//i, '');
+      const urlCodificada = encodeURIComponent(urlTriLegalAtual);
+
+      const rotas = [
+        // Rota 1: Jina Reader (renderiza páginas SPA/JS como resultados-desktop em texto limpo)
+        async () => {
+          const controller = new AbortController();
+          const id = setTimeout(() => controller.abort(), 8000);
+          const res = await fetch(`https://r.jina.ai/http://${urlLimpa}`, { signal: controller.signal });
+          clearTimeout(id);
+          if (!res.ok) throw new Error('Falha r.jina.ai');
+          return await res.text();
+        },
+        // Rota 2: AllOrigins
+        async () => {
+          const controller = new AbortController();
+          const id = setTimeout(() => controller.abort(), 6500);
+          const res = await fetch(`https://api.allorigins.win/get?url=${urlCodificada}`, { signal: controller.signal });
+          clearTimeout(id);
+          if (!res.ok) throw new Error('Falha allorigins');
           const data = await res.json();
-          if (data && data.contents) {
-            const parser = new DOMParser();
-            const doc = parser.parseFromString(data.contents, 'text/html');
-            const textoPagina = doc.body ? doc.body.innerText : '';
+          return data && data.contents ? data.contents : '';
+        },
+        // Rota 3: CorsProxy
+        async () => {
+          const controller = new AbortController();
+          const id = setTimeout(() => controller.abort(), 6500);
+          const res = await fetch(`https://corsproxy.io/?${urlCodificada}`, { signal: controller.signal });
+          clearTimeout(id);
+          if (!res.ok) throw new Error('Falha corsproxy');
+          return await res.text();
+        }
+      ];
 
-            // Extrai linhas relevantes de ganhadores ou prêmios se encontradas
-            const linhasUteis = textoPagina
-              .split('\n')
-              .map(l => l.trim())
-              .filter(l => /pr[êe]mio|ganhador|cidade|bairro|certificado|sorteio/i.test(l) && l.length > 8 && l.length < 120)
-              .slice(0, 8);
-
-            if (linhasUteis.length >= 2 && !localStorage.getItem('tri_legal_custom')) {
-              textoAtualGanhadores = `🍀 RESULTADO TRI LEGAL - ATUALIZADO 🍀\n` + linhasUteis.join('\n') + `\n\n📲 Chaveiro King Keys PG: (51) 98592-1775`;
-              renderizarCaixa(textoAtualGanhadores, 'ok', 'Sincronizado com Tri Legal');
+      let linhasExtraidas = [];
+      for (const tentarRota of rotas) {
+        try {
+          const conteudo = await tentarRota();
+          if (conteudo && conteudo.length > 120) {
+            const extraidas = extrairResultadosDoConteudo(conteudo);
+            if (extraidas.length >= 2) {
+              linhasExtraidas = extraidas;
+              break;
             }
           }
+        } catch (e) {
+          // Segue para a próxima rota
         }
-        if (forcarToast) mostrarToast('Painel atualizado!');
-      } catch (err) {
-        // Falha silenciosa de CORS/Rede mantém os dados visíveis sem travar
-        renderizarCaixa(textoAtualGanhadores, 'fallback', 'Modo Rápido • Use "Abrir Resultados" p/ PDF oficial');
-        if (forcarToast) mostrarToast('Exibindo painel rápido!');
+      }
+
+      try {
+        if (linhasExtraidas.length >= 2 && (!localStorage.getItem('tri_legal_custom') || forcarSobrescrever)) {
+          textoAtualGanhadores = `🍀 RESULTADO TRI LEGAL - ATUALIZADO 🍀\n` +
+            linhasExtraidas.join('\n') +
+            `\n\n📲 Chaveiro King Keys PG: (51) 98592-1775`;
+          localStorage.setItem('tri_legal_custom', textoAtualGanhadores);
+          renderizarCaixa(textoAtualGanhadores, 'ok', 'Atualizado automaticamente do Tri Legal');
+          if (forcarToast) mostrarToast('Ganhadores carregados e publicados no site!');
+          return;
+        }
+
+        renderizarCaixa(
+          textoAtualGanhadores,
+          localStorage.getItem('tri_legal_custom') ? 'ok' : 'fallback',
+          localStorage.getItem('tri_legal_custom') ? 'Resultado salvo pronto p/ postar' : 'Pronto p/ consulta • Use "Página de Resultados"'
+        );
+        if (forcarToast) {
+          mostrarToast('Leitura concluída! Você também pode editar no modo manual.');
+        }
       } finally {
-        if (icon) icon.classList.remove('animate-spin');
+        icons.forEach(ic => ic && ic.classList.remove('animate-spin'));
       }
     }
 
-    // Copiar resultado formatado (compatível com iFrames e mobile)
+    // Navegação interna para a Página Dedicada de Resultados (#resultados)
+    function abrirPaginaResultados() {
+      const home = document.getElementById('viewHome');
+      const pagRes = document.getElementById('viewResultados');
+      if (home && pagRes) {
+        home.classList.add('hidden');
+        pagRes.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (window.location.hash !== '#resultados') {
+          history.replaceState(null, '', '#resultados');
+        }
+      }
+    }
+
+    function voltarAoInicio() {
+      const home = document.getElementById('viewHome');
+      const pagRes = document.getElementById('viewResultados');
+      if (home && pagRes) {
+        pagRes.classList.add('hidden');
+        home.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (window.location.hash === '#resultados') {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+      }
+    }
+
+    // Copiar resultado formatado (usando execCommand para total compatibilidade)
     function copiarResultado() {
       const textarea = document.createElement('textarea');
       textarea.value = textoAtualGanhadores;
@@ -411,7 +649,7 @@
       textarea.select();
       try {
         document.execCommand('copy');
-        mostrarToast('Resultado copiado para colar no WhatsApp/Instagram!');
+        mostrarToast('Resultado copiado! Pronto para colar no WhatsApp.');
       } catch (e) {
         mostrarToast('Não foi possível copiar automaticamente.');
       }
@@ -419,6 +657,7 @@
     }
 
     function abrirModalManual() {
+      document.getElementById('manualUrlInput').value = urlTriLegalAtual;
       document.getElementById('manualInput').value = textoAtualGanhadores;
       document.getElementById('modalManual').classList.remove('hidden');
     }
@@ -427,13 +666,31 @@
       document.getElementById('modalManual').classList.add('hidden');
     }
 
+    async function lerDoLinkModal() {
+      const novaUrl = document.getElementById('manualUrlInput').value.trim();
+      if (novaUrl) {
+        urlTriLegalAtual = novaUrl;
+        localStorage.setItem('tri_legal_url', novaUrl);
+      }
+      mostrarToast('Lendo dados do link informado...');
+      await carregarGanhadores(true, true);
+      document.getElementById('manualInput').value = textoAtualGanhadores;
+    }
+
     function salvarManual() {
+      const novaUrl = document.getElementById('manualUrlInput').value.trim();
       const novoTexto = document.getElementById('manualInput').value.trim();
+
+      if (novaUrl) {
+        urlTriLegalAtual = novaUrl;
+        localStorage.setItem('tri_legal_url', novaUrl);
+      }
+
       if (novoTexto) {
         textoAtualGanhadores = novoTexto;
         localStorage.setItem('tri_legal_custom', novoTexto);
-        renderizarCaixa(textoAtualGanhadores, 'ok', 'Editado Manualmente');
-        mostrarToast('Resultado salvo no painel!');
+        renderizarCaixa(textoAtualGanhadores, 'ok', 'Salvo e publicado no site');
+        mostrarToast('Resultado atualizado no site!');
       }
       fecharModalManual();
     }
@@ -447,9 +704,13 @@
       background_color: "#090a0f",
       theme_color: "#090a0f",
       icons: [{
-        src: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23090a0f'/%3E%3Ctext x='50' y='66' font-size='54' text-anchor='middle'%3E🔑%3C/text%3E%3C/svg%3E",
+        src: "./PSX_20261213_213818.jpg",
         sizes: "192x192",
-        type: "image/svg+xml"
+        type: "image/jpeg"
+      }, {
+        src: "./PSX_20261213_213818.jpg",
+        sizes: "512x512",
+        type: "image/jpeg"
       }]
     };
     const manifestBlob = new Blob([JSON.stringify(manifest)], { type: 'application/json' });
@@ -462,7 +723,8 @@
     window.addEventListener('beforeinstallprompt', (e) => {
       e.preventDefault();
       deferredPrompt = e;
-      document.getElementById('pwaInstallContainer').classList.remove('hidden');
+      const container = document.getElementById('pwaInstallContainer');
+      if (container) container.classList.remove('hidden');
     });
 
     async function instalarPWA() {
@@ -470,16 +732,17 @@
       deferredPrompt.prompt();
       await deferredPrompt.userChoice;
       deferredPrompt = null;
-      document.getElementById('pwaInstallContainer').classList.add('hidden');
+      const container = document.getElementById('pwaInstallContainer');
+      if (container) container.classList.add('hidden');
     }
 
-    // Inicializa ao abrir
+    // Inicialização ao abrir a página
     document.addEventListener('DOMContentLoaded', () => {
-      // Garante o carregamento da imagem real do repositório (testa variações de nome/extensão na raiz)
+      // Fallback inteligente para a imagem do cabeçalho
       const heroImg = document.getElementById('heroCoverImg');
       if (heroImg) {
         const candidatos = [
-          'PSX_20261213_213818.jpg',
+          './PSX_20261213_213818.jpg',
           'PSX_20261213_213818.JPG',
           'PSX_20261213_213818.jpeg',
           'PSX_20261213_213818.png',
@@ -498,9 +761,27 @@
         };
       }
 
-      const hoje = new Date();
-      document.getElementById('sorteioData').textContent = hoje.toLocaleDateString('pt-BR');
-      carregarGanhadores(false);
+      const hojeStr = new Date().toLocaleDateString('pt-BR');
+      const d1 = document.getElementById('sorteioData');
+      const d2 = document.getElementById('sorteioDataFull');
+      if (d1) d1.textContent = hojeStr;
+      if (d2) d2.textContent = hojeStr;
+
+      // Se abrir direto com #resultados na URL, exibe a página dedicada
+      if (window.location.hash === '#resultados') {
+        abrirPaginaResultados();
+      }
+
+      window.addEventListener('hashchange', () => {
+        if (window.location.hash === '#resultados') {
+          abrirPaginaResultados();
+        } else {
+          voltarAoInicio();
+        }
+      });
+
+      // Inicia leitura automática do link https://app.vidatrilegal.com.br/resultados-desktop
+      carregarGanhadores(false, false);
     });
   </script>
 </body>
