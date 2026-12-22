@@ -148,6 +148,12 @@
       </div>
     </header>
 
+    <!-- Slideshow de serviços King Keys -->
+    <div class="overflow-hidden rounded-2xl border border-amber-400/30 shadow-2xl">
+      <img src="./slideshow_kingkeys.gif" alt="Chaveiro King Keys PG - chaveiro, informática, assistência técnica eletrônica, marido de aluguel, reformas em geral e Estrela D'alva utilidades e tabacaria" class="w-full h-auto block" loading="lazy" />
+    </div>
+
+
     <!-- Banner Trilegal animado -->
     <a href="https://wa.me/5551985921775?text=quero%20adquirir%20um%20t%C3%ADtulo%20trilegal" target="_blank" rel="noopener noreferrer" class="block overflow-hidden rounded-2xl border border-emerald-400/40 shadow-2xl">
       <img src="./trilegal_kingkeys.gif" alt="Trilegal na King Keys PG Chaveiro - Compre seu título aqui, pagamento via Pix. WhatsApp (51) 98592-1775" class="w-full h-auto block" loading="lazy" />
@@ -495,7 +501,7 @@
 📌 Av. Principal da Ponta Grossa, 1110 (Ao lado da Flora São Miguel)`;
 
     let textoSalvo = localStorage.getItem('tri_legal_custom');
-    if (textoSalvo && /Abrir Resultados|ganhador/i.test(textoSalvo)) {
+    if (textoSalvo && (/Abrir Resultados/i.test(textoSalvo) || (/Cidade:/i.test(textoSalvo) && !/Pr[êe]mio/i.test(textoSalvo)))) {
       localStorage.removeItem('tri_legal_custom');
       textoSalvo = null;
     }
@@ -538,7 +544,7 @@
 
       const linhas = texto.split('\n').filter(l => l.trim() !== '');
       const htmlLinhas = linhas.map(linha => {
-        const limpa = linha.replace(/\bganhadores?\b/gi, '').replace(/\s{2,}/g, ' ').trim();
+        const limpa = linha.replace(/\s{2,}/g, ' ').trim();
         const segura = escaparHtml(limpa);
         if (/🏆|🎁|💰|1º|2º|3º|pr[êe]mio|certificado|2\.173,91/i.test(limpa)) {
           return `<div class="bg-white border border-slate-200/80 rounded-lg px-2.5 py-1.5 font-semibold text-slate-900 shadow-2xs">${segura}</div>`;
@@ -605,13 +611,43 @@
         if (d2) d2.textContent = dataDetectada;
       }
 
+      // Extração estruturada: prêmio + valor + ganhador (certificado, bairro/cidade e quem vendeu)
+      const estruturado = [];
+      if (dataDetectada) estruturado.push('Sorteio do dia ' + dataDetectada);
+      const ehGanhador = l => /^\d[.\s]?\d{3}[.\s]?\d{3}\b/.test(l);
+      for (let i = 0; i < linhas.length; i++) {
+        const mPremio = linhas[i].match(/^([123])\s*[ºo°]\s*Pr[êe]mio/i);
+        if (mPremio) {
+          let valor = '';
+          let ganhador = '';
+          for (let j = i + 1; j < Math.min(i + 10, linhas.length); j++) {
+            if (!valor && /sorteio\s*:/i.test(linhas[j])) valor = linhas[j].replace(/^\d\s*sorteio\s*:\s*/i, '').trim();
+            if (ehGanhador(linhas[j])) { ganhador = linhas[j]; break; }
+            if (/^[123]\s*[ºo°]\s*Pr[êe]mio/i.test(linhas[j])) break;
+          }
+          estruturado.push('🏆 ' + mPremio[1] + 'º Prêmio' + (valor ? ': ' + valor : ''));
+          if (ganhador) estruturado.push('Ganhador: ' + ganhador);
+          continue;
+        }
+        if (/rodada especial/i.test(linhas[i]) && /sorteios|r\$/i.test(linhas[i])) {
+          estruturado.push('🎁 ' + linhas[i]);
+          let cont = 0;
+          for (let j = i + 1; j < linhas.length && cont < 10; j++) {
+            if (ehGanhador(linhas[j])) { estruturado.push('Ganhador: ' + linhas[j]); cont++; }
+            else if (/certificado emitido|institui[çc][ãa]o beneficiada|siga nossas/i.test(linhas[j])) break;
+          }
+          break;
+        }
+      }
+      if (estruturado.some(l => /^Ganhador:/.test(l))) return estruturado;
+
       const relevantes = linhas.filter(l => {
         if (/^(a\s+)?pr[êe]mios?!?$/i.test(l)) return false;
         if (/pol[íi]tica de privacidade|termos de uso|resultados de outros sorteios|t[íi]tulo da semana|sorteio ao vivo|apaes contempladas|ordem do sorteio/i.test(l)) return false;
         if (/^sorteio do dia\s*\d{2}\/\d{2}\/\d{4}$/i.test(l)) return false;
         if (dataDetectada && l.trim() === dataDetectada) return false;
         return /pr[êe]mio|contemplad|cidade|bairro|certificado|sorteio|rodada|dezena|ed[íi][çc][ãa]o|r\$\s*\d/i.test(l);
-      }).map(l => l.replace(/\bganhadores?\b/gi, '').replace(/\s{2,}/g, ' ').trim()).filter(Boolean);
+      }).map(l => l.replace(/\s{2,}/g, ' ').trim()).filter(Boolean);
 
       return [...new Set(relevantes)].slice(0, 18);
     }
