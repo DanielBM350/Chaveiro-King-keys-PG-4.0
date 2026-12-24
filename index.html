@@ -513,7 +513,7 @@ Ganhador: 0.078.823 SAO LEOPOLDO FOTO MULTICORES
 📌 Av. Principal da Ponta Grossa, 1110 (Ao lado da Flora São Miguel)`;
 
     let textoSalvo = localStorage.getItem('tri_legal_custom');
-    if (textoSalvo && (/Abrir Resultados/i.test(textoSalvo) || (/Cidade:/i.test(textoSalvo) && !/Ganhador:/i.test(textoSalvo)) || /Prêmio Principal/i.test(textoSalvo))) {
+    if (textoSalvo && !/Ganhador:/i.test(textoSalvo)) {
       localStorage.removeItem('tri_legal_custom');
       textoSalvo = null;
     }
@@ -661,7 +661,7 @@ Ganhador: 0.078.823 SAO LEOPOLDO FOTO MULTICORES
         return /pr[êe]mio|contemplad|cidade|bairro|certificado|sorteio|rodada|dezena|ed[íi][çc][ãa]o|r\$\s*\d/i.test(l);
       }).map(l => l.replace(/\s{2,}/g, ' ').trim()).filter(Boolean);
 
-      return [...new Set(relevantes)].slice(0, 18);
+      return []; // sem ganhador de verdade, nao aceita lixo da pagina
     }
 
     async function carregarGanhadores(forcarToast = false, forcarSobrescrever = false) {
@@ -715,7 +715,7 @@ Ganhador: 0.078.823 SAO LEOPOLDO FOTO MULTICORES
           const conteudo = await tentarRota();
           if (conteudo && conteudo.length > 120) {
             const extraidas = extrairResultadosDoConteudo(conteudo);
-            if (extraidas.length >= 2) {
+            if (extraidas.length >= 2 && extraidas.some(l => /Ganhador:/i.test(l))) {
               linhasExtraidas = extraidas;
               break;
             }
